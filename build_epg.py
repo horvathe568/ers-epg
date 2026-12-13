@@ -56,7 +56,8 @@ MAP = {
  "Ocko Star": ["Óčko.Star.HD.sk", "ÓČKOSTAR.cz"], "Retro Music TV": ["RETRO.Music.TV.sk", "RETROMUSICTV.cz"], "Senzi": ["Senzi.sk", "SENZITV.cz"],
  "Eurosport 4K Czechia": ["Eurosport.1.HD.sk", "EUROSPORT.cz"], "Sport (Slovakia)": [":ŠPORT.HD.sk"],
  "Sport1": ["SPORT1.cz", "Sport1.HD.sk"], "Sport2": ["SPORT2.cz"],
- "Arena Sport 1": ["Arena.Sport.1.HD.sk", "ARENASPORT1.cz"], "Arena Sport 2": ["Arena.Sport.2.HD.sk", "ARENASPORT2.cz"],
+ "Eurosport 1": ["Eurosport.1.HD.sk", "EUROSPORT.cz"], "Eurosport 2": ["Eurosport.2.HD.sk", "EUROSPORT2.cz"],
+ "Spektrum": ["Spektrum.HD.sk", "SPEKTRUM.cz"], "Spektrum Home": ["Spektrum.Home.HD.sk", "SPEKTRUMHOME.cz"],
  "TA3": ["TA3.cz", "TA3.HD.sk"],
  ":24": [":24.HD.sk"], "CNN Prima News": ["CNN.Prima.News.HD.sk", "CNNPRIMANEWS.cz"],
  "CS History": ["CS.History.sk", "CSHistory.cz"], "Slager Original": ["ŠLÁGRORIGINÁL.cz", "Šláger.Originál.HD.sk"], "CS Mystery": ["CS.Mystery.sk", "CSMYSTERY.cz", "CSMystery.cz"],
@@ -69,6 +70,24 @@ def parse_time(s):
     sign = 1 if off[0] == "+" else -1
     tz = timezone(sign * timedelta(hours=int(off[1:3]), minutes=int(off[3:5])))
     return dt.replace(tzinfo=tz)
+
+def clean(rows):
+    """Odstráni duplicity a prekryvy v zdroji: rovnaký začiatok -> ponechá podrobnejší názov; prekryv -> skráti predošlú reláciu."""
+    out = []
+    for st, sp, t, d in sorted(rows, key=lambda x: (x[0], x[1])):
+        if sp <= st:
+            continue
+        if out:
+            lst, lsp, lt, ld = out[-1]
+            if st == lst:
+                if (len(t), sp) > (len(lt), lsp):
+                    out[-1] = (st, sp, t, d)
+                continue
+            if st < lsp:
+                out[-1] = (lst, st, lt, ld)
+        out.append((st, sp, t, d))
+    return out
+
 
 def main():
     names = [l.strip() for l in open(NAMES, encoding="utf-8") if l.strip()]
@@ -112,7 +131,7 @@ def main():
             miss.append(name); continue
         ok += 1
         ET.SubElement(root, "channel", {"id": name})
-        for st, sp, t, d in sorted(progs[src]):
+        for st, sp, t, d in clean(progs[src]):
             p = ET.SubElement(root, "programme", {
                 "start": st.astimezone(timezone.utc).strftime("%Y%m%d%H%M%S +0000"),
                 "stop": sp.astimezone(timezone.utc).strftime("%Y%m%d%H%M%S +0000"), "channel": name})

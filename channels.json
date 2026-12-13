@@ -814,6 +814,26 @@
     "logo": "https://cdn.dobes.pw/tvp/640/animalplanet.png"
   },
   {
+    "name": "Spektrum",
+    "url": "http://88.212.15.50/live/test_spektrum/playlist.m3u8",
+    "tags": [
+      "doc"
+    ],
+    "logo": "https://cdn.dobes.pw/tvp/640/spektrum.png",
+    "short": "SP",
+    "color": "#6A1B9A"
+  },
+  {
+    "name": "Spektrum Home",
+    "url": "http://88.212.15.50/live/test_home_hevc/playlist.m3u8",
+    "tags": [
+      "doc"
+    ],
+    "logo": "https://cdn.dobes.pw/tvp/640/spektrumhome.png",
+    "short": "SH",
+    "color": "#6A1B9A"
+  },
+  {
     "name": "TV Lux (Slovakia)",
     "url": "https://stream.tvlux.sk/lux/ngrp:lux.stream_all/playlist.m3u8",
     "tags": [
@@ -1008,26 +1028,24 @@
     ]
   },
   {
-    "name": "Arena Sport 1",
-    "url": "http://88.212.15.50/live/test_arenasport/playlist.m3u8",
+    "name": "Eurosport 1",
+    "url": "http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8",
     "tags": [
       "sport"
     ],
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Arena_Sport_logo_2019.svg/512px-Arena_Sport_logo_2019.svg.png",
-    "backups": [
-      "http://88.212.15.19/live/test_arenasport/playlist.m3u8"
-    ]
+    "logo": "https://cdn.dobes.pw/tvp/640/eurosport1.png",
+    "short": "E1",
+    "color": "#1565C0"
   },
   {
-    "name": "Arena Sport 2",
-    "url": "http://88.212.15.50/live/test_arenasport_dva/playlist.m3u8",
+    "name": "Eurosport 2",
+    "url": "http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8",
     "tags": [
       "sport"
     ],
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Arena_Sport_logo_2019.svg/512px-Arena_Sport_logo_2019.svg.png",
-    "backups": [
-      "http://88.212.15.19/live/test_arenasport_dva/playlist.m3u8"
-    ]
+    "logo": "https://cdn.dobes.pw/tvp/640/eurosport2.png",
+    "short": "E2",
+    "color": "#1565C0"
   },
   {
     "name": ":24",

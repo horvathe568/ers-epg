@@ -79,6 +79,8 @@ Viasat Explore (Czech Republic)
 Viasat History (Czech Republic)
 Viasat Nature (Czech Republic)
 Animal Planet (Czech Republic)
+Spektrum
+Spektrum Home
 TV Lux (Slovakia)
 TV Noe+
 TV Noe
@@ -101,8 +103,8 @@ Eurosport 4K Czechia
 Sport (Slovakia)
 Sport1
 Sport2
-Arena Sport 1
-Arena Sport 2
+Eurosport 1
+Eurosport 2
 :24
 CNN Prima News
 CT24
