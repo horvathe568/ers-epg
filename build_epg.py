@@ -6,7 +6,7 @@ import gzip, re, unicodedata
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
-FILES = [("guide.xml.gz", "x")]  # tvoj osobný guide z Open-EPG
+FILES = [("guide.xml.gz", "g"), ("slovakia.xml.gz", "sk"), ("czech.xml.gz", "cz")]  # tvoj guide + celé SK a CZ
 NAMES = "names.txt"
 OUT = "epg.xml.gz"
 REPORT = "kanaly_open_epg.txt"
@@ -110,8 +110,12 @@ def main():
     now = datetime.now(timezone.utc)
     lo, hi = now - timedelta(hours=HOURS_BACK), now + timedelta(hours=HOURS_AHEAD)
     chans, progs = {}, {}
+    import os
     for path, tag in FILES:
+        if not os.path.exists(path):
+            print("Chýba súbor", path); continue
         load(path, tag, lo, hi, chans, progs)
+        print("%s: kanálov celkom %d, s programom %d" % (path, sum(1 for k in chans if k[0] == tag), sum(1 for k in progs if k[0] == tag)), flush=True)
     index = {}  # normalizovaný názov -> zoznam kľúčov kanála
     for key, labels in chans.items():
         for lab in labels:
