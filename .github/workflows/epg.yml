@@ -2,7 +2,7 @@ name: Obnova EPG
 
 on:
   schedule:
-    - cron: "0 3 * * *"
+    - cron: "30 6,18 * * *"
   workflow_dispatch:
 
 permissions:
@@ -11,17 +11,27 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
+      - name: Stiahnuť programy z Open-EPG (tvoj guide)
+        run: |
+          curl -fsSL --retry 4 --retry-delay 20 -A "Mozilla/5.0" -o guide.xml.gz https://www.open-epg.com/generate/hw9SZJYmDW.xml.gz
+          ls -la guide.xml.gz
+          gzip -t guide.xml.gz
+
       - name: Vyrobiť epg.xml.gz
         run: python build_epg.py
+
       - name: Uložiť zmenu
         run: |
           git config user.name "epg-bot"
           git config user.email "epg-bot@users.noreply.github.com"
-          git add epg.xml.gz
-          git diff --cached --quiet || git commit -m "EPG $(date -u +%F)"
+          git add epg.xml.gz kanaly_open_epg.txt
+          git diff --cached --quiet || git commit -m "EPG $(date -u +%F_%H%M)"
           git push
