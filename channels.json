@@ -109,6 +109,15 @@
     ]
   },
   {
+    "name": "Markíza +1",
+    "url": "http://88.212.7.14/live/test_mpjedna_hevc/playlist.m3u8",
+    "logo": "https://cdn.dobes.pw/tvp/640/markiza.png",
+    "tags": [
+      "sk"
+    ],
+    "short": "M+"
+  },
+  {
     "name": "Markíza Krimi",
     "url": "http://88.212.15.50/live/test_markiza_krimi_hevc/playlist.m3u8",
     "tags": [
@@ -819,7 +828,7 @@
     "tags": [
       "doc"
     ],
-    "logo": "https://cdn.dobes.pw/tvp/640/spektrum.png",
+    "logo": "https://i.imgur.com/F5Uosum.png",
     "short": "SP",
     "color": "#6A1B9A"
   },
@@ -829,7 +838,7 @@
     "tags": [
       "doc"
     ],
-    "logo": "https://cdn.dobes.pw/tvp/640/spektrumhome.png",
+    "logo": "https://i.imgur.com/VaVi65F.png",
     "short": "SH",
     "color": "#6A1B9A"
   },
@@ -1033,7 +1042,7 @@
     "tags": [
       "sport"
     ],
-    "logo": "https://cdn.dobes.pw/tvp/640/eurosport1.png",
+    "logo": "https://i.imgur.com/0o3zjC7.png",
     "short": "E1",
     "color": "#1565C0"
   },
@@ -1043,7 +1052,7 @@
     "tags": [
       "sport"
     ],
-    "logo": "https://cdn.dobes.pw/tvp/640/eurosport2.png",
+    "logo": "https://i.imgur.com/0o3zjC7.png",
     "short": "E2",
     "color": "#1565C0"
   },
