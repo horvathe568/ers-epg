@@ -1,67 +1,62 @@
 #!/usr/bin/env python3
-"""Zo zdrojového EPG (kozmali/sk-cz-epg) vyrobí malý epg.xml.gz iba s programami z apky.
-ID kanála vo výstupe = presný názov programu z channels.json."""
-import gzip, io, re, time, urllib.request
+"""Vyrobí epg.xml.gz pre apku z Open-EPG (open-epg.com): slovakia.xml.gz + czech.xml.gz.
+Kanály sa párujú podľa NÁZVU (aj ID) kanála. ID kanála vo výstupe = presný názov programu z names.txt.
+Pri každom behu sa zapíše aj kanaly_open_epg.txt (zoznam všetkého, čo zdroj ponúka)."""
+import gzip, re, unicodedata
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
-SRC = "https://raw.githubusercontent.com/kozmali/sk-cz-epg/main/epg.xml.gz"
+FILES = [("guide.xml.gz", "x")]  # tvoj osobný guide z Open-EPG
 NAMES = "names.txt"
 OUT = "epg.xml.gz"
-HOURS_BACK, HOURS_AHEAD = 6, 72
+REPORT = "kanaly_open_epg.txt"
+HOURS_BACK, HOURS_AHEAD = 6, 96
 
-# názov programu v apke -> zoznam ID v zdroji (použije sa prvé, ktoré má dáta)
-MAP = {
- "Jednotka": ["Jednotka.HD.sk", "JEDNOTKA.cz"], "Dvojka": ["Dvojka.HD.sk", "DVOJKA.cz"],
- "TV JOJ": ["JOJ.HD.sk", "JOJ.cz"], "JOJ Plus": ["JOJPLUS.cz", "JOJ.Plus.HD.sk"],
- "JOJ Krimi": ["Wau.HD.sk", "JOJ.Krimi.HD.sk"], "JOJ Family": ["JOJFAMILY.cz", "JOJ.Family.HD.sk"],
- "JOJ Cinema": ["JOJ.Cinema.HD.sk", "JOJCINEMA.cz"], "JOJ Šport": ["JOJ.ŠPORT.HD.sk", "JOJŠPORT.cz"],
- "Dajto": ["DAJTO.HD.sk", "DAJTO.cz"], "Markíza": ["Markíza.HD.sk", "MARKÍZA.cz"],
- "Markíza Krimi": ["Markíza.KRIMI.HD.sk", "MARKIZA_KRIMI.cz"], "Markíza Klasik": ["Markíza.Klasik.HD.sk", "MarkizaKlasik.cz"],
- "Prima SK": ["Prima.SK.HD.sk", "PRIMASK.cz"], "Prima Cool SK": ["Prima.COOL.SK.HD.sk", "PRIMACOOL.cz"],
- "Prima Krimi SK": ["Prima.Krimi.HD.sk", "PRIMAKRIMI.cz"], "Prima Love SK": ["Prima.LOVE.SK.HD.sk", "PRIMALOVE.cz"],
- "ČT1": ["ČT1.HD.sk", "ČT1.cz"], "ČT2": ["ČT2.HD.sk", "ČT2.cz"], "CT24": ["ČT24.HD.sk"], "CT Decko": ["ČT.:D.-.ČT.Art.HD.sk", "ČT D", "CTD.cz"],
- "Nova HD": ["NOVA.cz"], "Nova Action HD": ["NOVAACTION.cz"], "Nova Krimi": ["NOVAGOLD.cz", "NOVAKRIMI.cz"], "Nova Cinema": ["NOVACINEMA.cz"],
- "Prima CZ": ["PRIMA.cz"], "Prima Cool CZ": ["PRIMACOOL.cz"], "Prima Krimi CZ": ["PRIMAKRIMI.cz"],
- "Prima Love CZ": ["PRIMALOVE.cz"], "Prima Max": ["PRIMAMAX.cz"], "Prima Show": ["PRIMASHOW.cz"],
- "Prima Star": ["PRIMASTAR.cz"], "Prima Zoom": ["PRIMAZOOM.cz"],
- "AMC": ["AMCCHANNEL.cz"], "AXN": ["AXN.cz", "AXN.HD.sk"], "AXN Black": ["AXNBLACK.cz"], "AXN White": ["AXNWHITE.cz"],
- "HBO": ["HBO.HD.sk", "HBO.cz"], "HBO 2": ["HBO2.HD.sk", "HBO2.cz"], "HBO 3": ["HBO3.HD.sk", "HBO3.cz"],
- "Cinemax": ["Cinemax.HD.sk", "CINEMAX.cz"], "Cinemax 2": ["Cinemax.2.HD.sk", "CINEMAX2.cz"],
- "Filmbox": ["Filmbox.HD.sk", "FILMBOX.cz"], "FILMBOX+ Love & Crime": ["FILMBOXPLUS.cz", "Filmbox.Stars.HD.sk", "FILMBOXSTARS.cz"],
- "Filmbox+ Emotion": ["FILMBOXEXTRA.cz", "Filmbox.Extra.HD.sk"], "FILMBOX+ Comedy Czechia": ["FILMBOXFAMILY.cz", "Filmbox.Family.sk"],
- "Film+": ["FILM+.cz"], "Barrandov Krimi": ["Barrandov.Krimi.HD.sk", "BARRANDOVKRIMI.cz"],
- "FILMBOX+ Hits": ["FILMBOXPREMIUM.cz", "Filmbox.Premium.HD.sk"],
- "Nova Fun HD": ["NOVAFUN.cz"], "Nova Lady HD": ["NOVALADY.cz"], "Nova International": ["Nova.Intl..HD.sk", "NOVAINT.cz"],
- "Doma": ["Doma.HD.sk", "DOMA.cz"], "Markíza International": ["MARKÍZAINT.cz"],
- "JOJ WAU": ["Wau.HD.sk"], "JOJ24": ["JOJ.24.HD.sk", "JOJ24.cz"], "CS Film": ["CS.Film-CS.Horror.HD.sk", "CSFILM,MINI.cz"],
- "Kino Barrandov": ["Kino.Barrandov.HD.sk", "BARRANDOVKINO.cz"], "TV Barrandov": ["Barrandov.TV.HD.sk", "TVBARRANDOV.cz"],
- "Story4 Czechia": ["STORY.4.sk", "4StoryTV.cz"], "Warner TV": ["WarnerTV.cz"], "Televize Seznam": ["SEZNAMTV.cz"],
- "Viasat Epic Drama Czechia": ["Epic.Drama.HD.sk", "VIASATEPICDRAMA.cz"],
- "Cartoon Network CEE Czech Republic": ["Cartoon.Network.HD.sk", "CARTOONNETWORK.cz"], "Cartoonito CEE Czechia": ["CARTOONITO.cz", "Cartoonito.cz"],
- "Disney Channel (Czech Republic)": ["Disney.Channel.sk", "DISNEYCHANNEL.cz"], "Disney Junior (Czech Republic)": ["DISNEYJUNIOR.cz"],
- "ducktv PLUS": ["Duck.TV.HD.sk"], "Minimax CEE": ["Minimax.sk", "MINIMAX.cz"],
- "Nick Jr. (Czech Republic)": ["NICKJRTHORCZ.cz"], "Nickelodeon (Czech Republic)": ["NICKELODEON.cz"], "Nicktoons (Czech Republic)": ["NICKTOON.cz"],
- "Turbo TV": ["Turbo.TV.sk"], "History (Czech Republic)": ["History.HD.sk", "THEHISTORYCHANNEL.cz"], "History2": ["HISTORY2.cz", "History.2.sk"],
- "Investigation Discovery (Czech Republic)": ["CRIMEandINVESTIGATION.cz"],
- "National Geographic (Czech Republic)": ["NATIONALGEOGRAPHIC.cz"], "National Geographic Wild (Czech Republic)": ["NATGEOWILD.cz"],
- "Travel Channel (Czech Republic)": ["Travel.Channel.HD.sk", "TRAVELCHANNEL.cz"],
- "Travelxp": ["TRAVELXP4K.cz", "Travelxp.4K.cz", "TRAVELXP.cz"],
- "Viasat Explore (Czech Republic)": ["Viasat.Explore.HD.sk", "ViasatExplore.cz"], "Viasat History (Czech Republic)": ["Viasat.History.HD.sk", "VIASATHISTORY.cz"],
- "Viasat Nature (Czech Republic)": ["Viasat.Nature.HD.sk", "VIASATNATURE.cz"], "Animal Planet (Czech Republic)": ["Animal.Planet.HD.sk", "ANIMALPLANET.cz"],
- "TV Lux (Slovakia)": ["Lux.TV.HD.sk", "TVLUX.cz"], "TV Noe+": ["NOE.sk", "TVNOE.cz"], "TV Noe": ["NOE.sk", "TVNOE.cz"], "TV NRSR": ["tv.NRSR.sk"],
- "TLC (Czech Republic)": ["TLC.HD.sk", "TLC.cz"],
- "Music Box Classic": ["MUSICBOXCLASSIC.cz"], "Music Box Dance": ["MUSICBOXDANCE.cz"], "Music Box Hits": ["MUSICBOXHITS.cz"], "Music Box Sexy": ["MUSICBOXSEXY.cz"],
- "Ocko": ["Óčko.HD.sk", "ÓČKO.cz"], "Ocko Black": ["Óčko.Black.HD.sk", "ÓČKOBlack.cz"], "Ocko Expres": ["Óčko.Expres.HD.sk", "ÓČKOEXPRES.cz"],
- "Ocko Star": ["Óčko.Star.HD.sk", "ÓČKOSTAR.cz"], "Retro Music TV": ["RETRO.Music.TV.sk", "RETROMUSICTV.cz"], "Senzi": ["Senzi.sk", "SENZITV.cz"],
- "Eurosport 4K Czechia": ["Eurosport.1.HD.sk", "EUROSPORT.cz"], "Sport (Slovakia)": [":ŠPORT.HD.sk"],
- "Sport1": ["SPORT1.cz", "Sport1.HD.sk"], "Sport2": ["SPORT2.cz"],
- "Eurosport 1": ["Eurosport.1.HD.sk", "EUROSPORT.cz"], "Eurosport 2": ["Eurosport.2.HD.sk", "EUROSPORT2.cz"],
- "Spektrum": ["Spektrum.HD.sk", "SPEKTRUM.cz"], "Spektrum Home": ["Spektrum.Home.HD.sk", "SPEKTRUMHOME.cz"],
- "TA3": ["TA3.cz", "TA3.HD.sk"],
- ":24": [":24.HD.sk"], "CNN Prima News": ["CNN.Prima.News.HD.sk", "CNNPRIMANEWS.cz"],
- "CS History": ["CS.History.sk", "CSHistory.cz"], "Slager Original": ["ŠLÁGRORIGINÁL.cz", "Šláger.Originál.HD.sk"], "CS Mystery": ["CS.Mystery.sk", "CSMYSTERY.cz", "CSMystery.cz"],
+# Ručné doplnenie: názov v apke -> názvy/ID v zdroji (aj viac), ak sa nezhodujú samy
+ALIAS = {
+ "Jednotka": ["STVR 1", "Jednotka", "RTVS 1", "STV1"], "Dvojka": ["STVR 2", "Dvojka", "RTVS 2", "STV2"],
+ "TV JOJ": ["JOJ", "TV JOJ"], "JOJ Plus": ["JOJ Plus", "Plus"], "JOJ Krimi": ["WAU", "JOJ Krimi"], "JOJ WAU": ["WAU", "JOJ WAU"],
+ "JOJ Family": ["JOJ Family"], "JOJ Cinema": ["JOJ Cinema"], "JOJ Šport": ["JOJ Sport", "JOJ Šport"], "JOJ24": ["JOJ 24", "JOJ24"],
+ "Dajto": ["Dajto"], "Markíza": ["Markiza", "Markíza"], "Markíza Krimi": ["Markiza Krimi", "Markíza Krimi"],
+ "Markíza Klasik": ["Markiza Klasik", "Markíza Klasik"], "Doma": ["Doma"], "Markíza International": ["Markiza International"],
+ "Prima SK": ["Prima SK"], "Prima Cool SK": ["Prima Cool SK"], "Prima Krimi SK": ["Prima Krimi SK"], "Prima Love SK": ["Prima Love SK"],
+ "ČT1": ["CT1", "ČT1", "CT 1"], "ČT2": ["CT2", "ČT2", "CT 2"], "CT24": ["CT24", "ČT24", "CT 24"], "CT Decko": ["CT D", "ČT :D", "CT Decko", "ČT Déčko"],
+ "Nova HD": ["Nova"], "Nova Cinema": ["Nova Cinema"], "Nova Action HD": ["Nova Action"], "Nova Fun HD": ["Nova Fun"],
+ "Nova Lady HD": ["Nova Lady"], "Nova Krimi": ["Nova Krimi", "Nova Gold"], "Nova International": ["Nova International"],
+ "Prima CZ": ["Prima"], "Prima Cool CZ": ["Prima Cool"], "Prima Krimi CZ": ["Prima Krimi"], "Prima Love CZ": ["Prima Love"],
+ "Prima Max": ["Prima Max"], "Prima Show": ["Prima Show"], "Prima Star": ["Prima Star"], "Prima Zoom": ["Prima Zoom"],
+ "AMC": ["AMC"], "AXN": ["AXN"], "AXN Black": ["AXN Black"], "AXN White": ["AXN White"],
+ "HBO": ["HBO"], "HBO 2": ["HBO 2", "HBO2"], "HBO 3": ["HBO 3", "HBO3"], "Cinemax": ["Cinemax"], "Cinemax 2": ["Cinemax 2"],
+ "Filmbox": ["Filmbox"], "Film+": ["Film+", "Film Plus"], "Barrandov Krimi": ["Barrandov Krimi"], "Kino Barrandov": ["Kino Barrandov"],
+ "TV Barrandov": ["TV Barrandov", "Barrandov"], "Warner TV": ["Warner TV"], "Televize Seznam": ["Televize Seznam", "Seznam TV"],
+ "Cartoon Network CEE Czech Republic": ["Cartoon Network"], "Cartoonito CEE Czechia": ["Cartoonito"], "Disney Channel": ["Disney Channel"],
+ "Minimax": ["Minimax"], "Nick Jr.": ["Nick Jr"], "Nickelodeon": ["Nickelodeon"], "Nicktoons": ["Nicktoons"],
+ "History": ["History"], "History2": ["History 2", "History2"], "Investigation Discovery": ["Investigation Discovery", "ID"],
+ "National Geographic": ["National Geographic", "Nat Geo"], "Nat Geo Wild": ["National Geographic Wild", "Nat Geo Wild"],
+ "Travel Channel": ["Travel Channel"], "Travelxp": ["Travelxp"], "Viasat Explore": ["Viasat Explore"], "Viasat History": ["Viasat History"],
+ "Viasat Nature": ["Viasat Nature"], "Animal Planet": ["Animal Planet"], "Spektrum": ["Spektrum"], "Spektrum Home": ["Spektrum Home"],
+ "TLC": ["TLC"], "TV Lux (Slovakia)": ["TV Lux", "Lux"], "TV Noe": ["TV Noe", "Noe"], "TV Noe+": ["TV Noe+", "Noe+"], "TV NRSR": ["TV NRSR", "NR SR"],
+ "Music Box Classic": ["Music Box Classic"], "Music Box Dance": ["Music Box Dance"], "Music Box Hits": ["Music Box Hits"],
+ "Music Box Sexy": ["Music Box Sexy"], "Ocko": ["Ocko", "Óčko"], "Ocko Black": ["Ocko Black", "Óčko Black"], "Ocko Expres": ["Ocko Expres", "Óčko Expres"],
+ "Ocko Gold": ["Ocko Gold", "Óčko Gold"], "Ocko Star": ["Ocko Star", "Óčko Star"], "Retro Music TV": ["Retro Music", "Retro Music TV"],
+ "Senzi": ["Senzi"], "Slager Muzika": ["Slager Muzika", "Šlágr Muzika"], "Slager Original": ["Slager Original", "Šlágr Originál"],
+ "Eurosport 1": ["Eurosport 1", "Eurosport"], "Eurosport 2": ["Eurosport 2"], "Eurosport 4K Czechia": ["Eurosport 4K"],
+ "Sport (Slovakia)": ["STVR Sport", "RTVS Sport", "Sport"], "Sport1": ["Sport 1", "Sport1"], "Sport2": ["Sport 2", "Sport2"],
+ ":24": ["STVR 24", "RTVS 24", ":24"], "CNN Prima News": ["CNN Prima News"], "CT Sport": ["CT Sport", "ČT Sport"], "ČT24": ["CT24", "ČT24"],
+ "TA3": ["TA3", "TA 3"], "CS History": ["CS History"], "CS Mystery": ["CS Mystery"], "CS Film": ["CS Film"],
+ "Turbo TV": ["Turbo TV", "Turbo"], "Story4 Czechia": ["Story 4", "Story4"], "Viasat Epic Drama Czechia": ["Epic Drama", "Viasat Epic Drama"],
+ "ducktv PLUS": ["Duck TV", "ducktv"], "Discovery": ["Discovery Channel", "Discovery"],
 }
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", (s or "").lower())
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    s = re.sub(r"\(.*?\)|\[.*?\]", "", s)
+    s = re.sub(r"\b(czech republic|czechia|slovakia|central europe|cee|europe)\b", "", s)
+    s = re.sub(r"\b(hd|fhd|uhd|sd|4k)\b", "", s)
+    return re.sub(r"[^a-z0-9+]", "", s)
+
 
 def parse_time(s):
     m = re.match(r"(\d{14})\s*([+-]\d{4})?", s)
@@ -89,49 +84,59 @@ def clean(rows):
     return out
 
 
+
+def load(path, tag, lo, hi, chans, progs):
+    with gzip.open(path, "rb") as f:
+        for _, el in ET.iterparse(f, events=("end",)):
+            if el.tag == "channel":
+                cid = el.get("id")
+                chans[(tag, cid)] = [d.text for d in el.findall("display-name") if d.text] + [cid]
+                el.clear()
+            elif el.tag == "programme":
+                cid = (tag, el.get("channel"))
+                try:
+                    st, sp = parse_time(el.get("start")), parse_time(el.get("stop"))
+                except Exception:
+                    el.clear(); continue
+                if sp > lo and st < hi:
+                    t = (el.findtext("title") or "").strip()
+                    if t.lower() not in ("", "no data", "žiadne dáta", "bez dat"):
+                        progs.setdefault(cid, []).append((st, sp, t, (el.findtext("desc") or "")[:300]))
+                el.clear()
+
+
 def main():
     names = [l.strip() for l in open(NAMES, encoding="utf-8") if l.strip()]
-    print("Sťahujem zdroj…", flush=True)
-    raw = None
-    for pokus in range(4):  # zdroj občas na chvíľu zlyhá, skúsime viackrát
-        try:
-            raw = urllib.request.urlopen(urllib.request.Request(SRC, headers={"User-Agent": "epg-builder"}), timeout=120).read()
-            break
-        except Exception as e:
-            print("Zdroj zlyhal (pokus %d): %s" % (pokus + 1, e), flush=True)
-            time.sleep(20 * (pokus + 1))
-    if raw is None:
-        raise SystemExit("Zdroj EPG sa nepodarilo stiahnuť")
     now = datetime.now(timezone.utc)
     lo, hi = now - timedelta(hours=HOURS_BACK), now + timedelta(hours=HOURS_AHEAD)
-    wanted = {i for ids in MAP.values() for i in ids}
-    progs = {}  # id zdroja -> zoznam (start, stop, title, desc)
-    with gzip.open(io.BytesIO(raw), "rb") as f:
-        for _, el in ET.iterparse(f, events=("end",)):
-            if el.tag == "programme":
-                cid = el.get("channel")
-                if cid in wanted:
-                    st, sp = parse_time(el.get("start")), parse_time(el.get("stop"))
-                    if sp > lo and st < hi:
-                        t = el.findtext("title") or ""
-                        if t.strip().lower() in ("", "no data", "žiadne dáta", "bez dat"):
-                            el.clear(); continue  # prázdny zástupný záznam zdroja
-                        d = (el.findtext("desc") or "")[:300]
-                        progs.setdefault(cid, []).append((st, sp, t, d))
-                el.clear()
-            elif el.tag == "channel":
-                el.clear()
+    chans, progs = {}, {}
+    for path, tag in FILES:
+        load(path, tag, lo, hi, chans, progs)
+    index = {}  # normalizovaný názov -> zoznam kľúčov kanála
+    for key, labels in chans.items():
+        for lab in labels:
+            n = norm(lab)
+            index.setdefault(n, set()).add(key)
+            for suf in ("cz", "sk"):  # názvy v Open-EPG majú príponu .cz / .sk
+                if n.endswith(suf) and len(n) > 4:
+                    index.setdefault(n[:-len(suf)], set()).add(key)
+    with open(REPORT, "w", encoding="utf-8") as r:
+        for key, labels in sorted(chans.items()):
+            r.write("%s | %s | %s | programov: %d\n" % (key[0], key[1], " / ".join(labels[:-1]), len(progs.get(key, []))))
     root = ET.Element("tv", {"generated": now.strftime("%Y-%m-%d %H:%M UTC")})
     ok, miss = 0, []
     for name in names:
-        # zo zdrojov vyberieme ten, ktorého program siaha najďalej do budúcnosti (starý/neúplný zdroj sa preskočí)
-        cands = [i for i in MAP.get(name, []) if progs.get(i)]
-        src = max(cands, key=lambda i: max(x[1] for x in progs[i])) if cands else None
-        if not src:
+        variants = [name] + ALIAS.get(name, [])
+        cands = set()
+        for v in variants:
+            cands |= index.get(norm(v), set())
+        cands = [c for c in cands if progs.get(c)]
+        if not cands:
             miss.append(name); continue
+        best = max(cands, key=lambda c: (max(x[1] for x in progs[c]), len(progs[c])))
         ok += 1
         ET.SubElement(root, "channel", {"id": name})
-        for st, sp, t, d in clean(progs[src]):
+        for st, sp, t, d in clean(progs[best]):
             p = ET.SubElement(root, "programme", {
                 "start": st.astimezone(timezone.utc).strftime("%Y%m%d%H%M%S +0000"),
                 "stop": sp.astimezone(timezone.utc).strftime("%Y%m%d%H%M%S +0000"), "channel": name})
@@ -140,9 +145,12 @@ def main():
     data = ET.tostring(root, encoding="utf-8", xml_declaration=True)
     with gzip.open(OUT, "wb") as g:
         g.write(data)
-    print(f"Hotovo: {ok} z {len(names)} programov má EPG, súbor {len(data)//1024} kB (gz {len(open(OUT,'rb').read())//1024} kB)")
+    print("Hotovo: %d z %d programov má EPG (%d kB)" % (ok, len(names), len(data) // 1024))
     if miss:
         print("BEZ EPG:", ", ".join(miss))
+    if ok < 20:
+        raise SystemExit("Priveľa chýbajúcich kanálov – EPG sa neprepíše")
+
 
 if __name__ == "__main__":
     main()
