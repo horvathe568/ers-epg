@@ -6,66 +6,66 @@ cz | 2x2.cz | 2x2.cz | programov: 29
 cz | 33Kanal.cz | 33 kanal.cz | programov: 28
 cz | 360TUNEBOX.cz | 360 TUNE BOX.cz | programov: 28
 cz | 366TV.cz | 36.6 TV.cz | programov: 0
-cz | 3SAT.cz | 3SAT.cz | programov: 48
+cz | 3SAT.cz | 3SAT.cz | programov: 47
 cz | 4FunDance.cz | 4Fun Dance.cz | programov: 10
 cz | 4FunKids.cz | 4Fun Kids.cz | programov: 23
 cz | 4FunTV.cz | 4Fun TV.cz | programov: 17
 cz | 5Kanal.cz | 5 Kanal.cz | programov: 0
-cz | A11.cz | A11.cz | programov: 38
+cz | A11.cz | A11.cz | programov: 37
 cz | ABCTV.cz | ABC TV.cz | programov: 28
-cz | AMC.cz | AMC.cz | programov: 23
-cz | AMCBalkan.cz | AMC Balkan.cz | programov: 21
-cz | AMCCHANNEL.cz | AMC CHANNEL.cz | programov: 21
-cz | ANIXE.cz | ANIXE.cz | programov: 43
+cz | AMC.cz | AMC.cz | programov: 21
+cz | AMCBalkan.cz | AMC Balkan.cz | programov: 20
+cz | AMCCHANNEL.cz | AMC CHANNEL.cz | programov: 20
+cz | ANIXE.cz | ANIXE.cz | programov: 42
 cz | ARTE.cz | ARTE.cz | programov: 34
 cz | ATR.cz | ATR.cz | programov: 0
-cz | ATV.cz | ATV.cz | programov: 32
-cz | ATVSpirit.cz | ATV Spirit.cz | programov: 30
-cz | AXN.cz | AXN.cz | programov: 30
+cz | ATV.cz | ATV.cz | programov: 31
+cz | ATVSpirit.cz | ATV Spirit.cz | programov: 29
+cz | AXN.cz | AXN.cz | programov: 29
 cz | AXNBlack.cz | AXN Black.cz | programov: 29
-cz | AXNSat.cz | AXN Sat.cz | programov: 26
-cz | AXNWhite.cz | AXN White.cz | programov: 26
-cz | AdventureTV.cz | Adventure TV.cz | programov: 38
+cz | AXNSat.cz | AXN Sat.cz | programov: 25
+cz | AXNWhite.cz | AXN White.cz | programov: 25
+cz | AdventureTV.cz | Adventure TV.cz | programov: 37
 cz | AfrickeNebe.cz | Africké nebe.cz | programov: 28
 cz | Akvarium.cz | Akvárium.cz | programov: 28
-cz | AlJazeera.cz | Al Jazeera.cz | programov: 43
-cz | AnimalPlanet.cz | Animal Planet.cz | programov: 35
+cz | AlJazeera.cz | Al Jazeera.cz | programov: 42
+cz | AnimalPlanet.cz | Animal Planet.cz | programov: 34
 cz | Antena3.cz | Antena3.cz | programov: 0
-cz | AntenaTV.cz | Antena TV.cz | programov: 32
-cz | Arcadia.cz | Arcadia.cz | programov: 94
+cz | AntenaTV.cz | Antena TV.cz | programov: 31
+cz | Arcadia.cz | Arcadia.cz | programov: 93
 cz | Arirang.cz | Arirang.cz | programov: 0
-cz | AuroraTVPlus.cz | Aurora TV+.cz | programov: 138
-cz | AutoMotorSport.cz | Auto Motor Sport.cz | programov: 71
+cz | AuroraTVPlus.cz | Aurora TV+.cz | programov: 132
+cz | AutoMotorSport.cz | Auto Motor Sport.cz | programov: 69
 cz | B1Televizija.cz | B1 Televizija.cz | programov: 13
-cz | BBCBrit.cz | BBC Brit.cz | programov: 29
-cz | BBCCzech.cz | BBC Czech.cz | programov: 59
+cz | BBCBrit.cz | BBC Brit.cz | programov: 28
+cz | BBCCzech.cz | BBC Czech.cz | programov: 57
 cz | BBCEarth.cz | BBC Earth.cz | programov: 26
 cz | BBCFirst.cz | BBC First.cz | programov: 29
 cz | BBCFour.cz | BBC Four.cz | programov: 13
 cz | BBCOne.cz | BBC One.cz | programov: 28
 cz | BBCRadio.cz | BBC Radio.cz | programov: 84
 cz | BBCTwo.cz | BBC Two.cz | programov: 30
-cz | BBCWorldNews.cz | BBC World News.cz | programov: 70
-cz | BNTelevizija.cz | BN Televizija.cz | programov: 32
-cz | BR.cz | BR.cz | programov: 49
-cz | BabesTV.cz | Babes TV.cz | programov: 80
-cz | BabyTV.cz | Baby TV.cz | programov: 403
-cz | BangU.cz | BangU.cz | programov: 73
+cz | BBCWorldNews.cz | BBC World News.cz | programov: 69
+cz | BNTelevizija.cz | BN Televizija.cz | programov: 30
+cz | BR.cz | BR.cz | programov: 48
+cz | BabesTV.cz | Babes TV.cz | programov: 78
+cz | BabyTV.cz | Baby TV.cz | programov: 395
+cz | BangU.cz | BangU.cz | programov: 72
 cz | BanovinaTV.cz | Banovina TV.cz | programov: 15
-cz | Barrandov.cz | Barrandov.cz | programov: 30
-cz | BarrandovKino.cz | Barrandov Kino.cz | programov: 26
+cz | Barrandov.cz | Barrandov.cz | programov: 29
+cz | BarrandovKino.cz | Barrandov Kino.cz | programov: 25
 cz | BarrandovKrimi.cz | Barrandov Krimi.cz | programov: 27
-cz | BarrandovTVAD.cz | Barrandov TV AD.cz | programov: 30
+cz | BarrandovTVAD.cz | Barrandov TV AD.cz | programov: 29
 cz | Bloomberg.cz | Bloomberg.cz | programov: 19
-cz | BlueHustler.cz | Blue Hustler.cz | programov: 33
+cz | BlueHustler.cz | Blue Hustler.cz | programov: 32
 cz | BlueTV.cz | Blue TV.cz | programov: 35
 cz | Bober.cz | Bober.cz | programov: 19
-cz | BodyInBalance.cz | Body in Balance.cz | programov: 47
+cz | BodyInBalance.cz | Body in Balance.cz | programov: 46
 cz | Bollywood.cz | Bollywood.cz | programov: 12
-cz | BravaHDTV.cz | Brava HDTV.cz | programov: 28
+cz | BravaHDTV.cz | Brava HDTV.cz | programov: 27
 cz | BravoKids.cz | Bravo! Kids.cz | programov: 14
 cz | BravoTV.cz | bravo! TV.cz | programov: 14
-cz | BrazzersTVEurope.cz | Brazzers TV Europe.cz | programov: 76
+cz | BrazzersTVEurope.cz | Brazzers TV Europe.cz | programov: 74
 cz | CANALPlusSport.cz | CANAL+ Sport.cz | programov: 21
 cz | CANALPlusSport2.cz | CANAL+ Sport 2.cz | programov: 14
 cz | CANALPlusSport3.cz | CANAL+ Sport 3.cz | programov: 10
@@ -77,46 +77,46 @@ cz | CANALPlusSport8.cz | CANAL+ Sport 8.cz | programov: 10
 cz | CBBC.cz | CBBC.cz | programov: 59
 cz | CCTV4Europe.cz | CCTV4 Europe.cz | programov: 43
 cz | CCTV9.cz | CCTV9.cz | programov: 40
-cz | CETV.cz | CETV.cz | programov: 55
-cz | CGTNArabic.cz | CGTN Arabic.cz | programov: 51
-cz | CGTNDocumentary.cz | CGTN Documentary.cz | programov: 42
-cz | CGTNEnglish.cz | CGTN English.cz | programov: 54
-cz | CGTNEspanol.cz | CGTN Espanol.cz | programov: 56
-cz | CGTNFrancais.cz | CGTN Francais.cz | programov: 48
-cz | CGTNRusskij.cz | CGTN Russkij.cz | programov: 53
+cz | CETV.cz | CETV.cz | programov: 54
+cz | CGTNArabic.cz | CGTN Arabic.cz | programov: 50
+cz | CGTNDocumentary.cz | CGTN Documentary.cz | programov: 41
+cz | CGTNEnglish.cz | CGTN English.cz | programov: 52
+cz | CGTNEspanol.cz | CGTN Espanol.cz | programov: 54
+cz | CGTNFrancais.cz | CGTN Francais.cz | programov: 47
+cz | CGTNRusskij.cz | CGTN Russkij.cz | programov: 52
 cz | CMCTelevizija.cz | CMC Televizija.cz | programov: 30
 cz | CMUSIC.cz | C MUSIC.cz | programov: 7
 cz | CMusicTV.cz | C Music TV.cz | programov: 7
-cz | CNBCEurope.cz | CNBC Europe.cz | programov: 21
+cz | CNBCEurope.cz | CNBC Europe.cz | programov: 20
 cz | CNN.cz | CNN.cz | programov: 35
 cz | CNNInternational.cz | CNN International.cz | programov: 35
 cz | CNNPrimaNews.cz | CNN Prima News.cz | programov: 30
-cz | CRoBrno.cz | ČRo Brno.cz | programov: 53
-cz | CRoCeskeBudejovice.cz | ČRo České Budějovice.cz | programov: 62
-cz | CRoDDur.cz | ČRo D-dur.cz | programov: 129
+cz | CRoBrno.cz | ČRo Brno.cz | programov: 52
+cz | CRoCeskeBudejovice.cz | ČRo České Budějovice.cz | programov: 61
+cz | CRoDDur.cz | ČRo D-dur.cz | programov: 123
 cz | CRoDvojka.cz | ČRo Dvojka.cz | programov: 30
-cz | CRoHradecKralove.cz | ČRo Hradec Králové.cz | programov: 63
+cz | CRoHradecKralove.cz | ČRo Hradec Králové.cz | programov: 62
 cz | CRoJazz.cz | ČRo Jazz.cz | programov: 26
-cz | CRoKarlovyVary.cz | ČRo Karlovy Vary.cz | programov: 62
-cz | CRoLiberec.cz | ČRo Liberec.cz | programov: 94
-cz | CRoOlomouc.cz | ČRo Olomouc.cz | programov: 56
+cz | CRoKarlovyVary.cz | ČRo Karlovy Vary.cz | programov: 61
+cz | CRoLiberec.cz | ČRo Liberec.cz | programov: 89
+cz | CRoOlomouc.cz | ČRo Olomouc.cz | programov: 54
 cz | CRoOstrava.cz | ČRo Ostrava.cz | programov: 42
-cz | CRoPardubice.cz | ČRo Pardubice.cz | programov: 61
-cz | CRoPlus.cz | ČRo Plus.cz | programov: 99
-cz | CRoPlzen.cz | ČRo Plzeň.cz | programov: 69
+cz | CRoPardubice.cz | ČRo Pardubice.cz | programov: 60
+cz | CRoPlus.cz | ČRo Plus.cz | programov: 97
+cz | CRoPlzen.cz | ČRo Plzeň.cz | programov: 68
 cz | CRoPohoda.cz | ČRo Pohoda.cz | programov: 30
-cz | CRoPragueInternational.cz | ČRo Prague International.cz | programov: 55
-cz | CRoRadioJunior.cz | ČRo Rádio Junior.cz | programov: 28
-cz | CRoRadioPraha.cz | ČRo Radio Praha.cz | programov: 55
+cz | CRoPragueInternational.cz | ČRo Prague International.cz | programov: 54
+cz | CRoRadioJunior.cz | ČRo Rádio Junior.cz | programov: 27
+cz | CRoRadioPraha.cz | ČRo Radio Praha.cz | programov: 54
 cz | CRoRadioWave.cz | ČRo Radio Wave.cz | programov: 12
-cz | CRoRadiozurnal.cz | ČRo Radiožurnál.cz | programov: 105
-cz | CRoReginaDABPraha.cz | ČRo Regina DAB Praha.cz | programov: 134
-cz | CRoRegion.cz | ČRo Region.cz | programov: 78
-cz | CRoSever.cz | ČRo Sever.cz | programov: 85
+cz | CRoRadiozurnal.cz | ČRo Radiožurnál.cz | programov: 102
+cz | CRoReginaDABPraha.cz | ČRo Regina DAB Praha.cz | programov: 128
+cz | CRoRegion.cz | ČRo Region.cz | programov: 77
+cz | CRoSever.cz | ČRo Sever.cz | programov: 80
 cz | CRoVltava.cz | ČRo Vltava.cz | programov: 22
-cz | CRoVysocina.cz | ČRo Vysočina.cz | programov: 66
+cz | CRoVysocina.cz | ČRo Vysočina.cz | programov: 64
 cz | CRoZlin.cz | ČRo Zlín.cz | programov: 38
-cz | CSFilm.cz | CS film.cz | programov: 46
+cz | CSFilm.cz | CS film.cz | programov: 43
 cz | CSHistory.cz | CS History.cz | programov: 28
 cz | CSHorror.cz | CS Horror.cz | programov: 5
 cz | CSMystery.cz | CS Mystery.cz | programov: 27
@@ -130,81 +130,81 @@ cz | CT2.cz | ČT2.cz | programov: 34
 cz | CT24.cz | ČT 24.cz | programov: 57
 cz | CT2AD.cz | ČT2 AD.cz | programov: 34
 cz | CTArt.cz | ČT art.cz | programov: 14
-cz | CTD.cz | ČT :D.cz | programov: 90
-cz | CTDAD.cz | ČT D AD.cz | programov: 104
-cz | CTDCTArt.cz | ČT :D / ČT art.cz | programov: 104
+cz | CTD.cz | ČT :D.cz | programov: 87
+cz | CTDAD.cz | ČT D AD.cz | programov: 101
+cz | CTDCTArt.cz | ČT :D / ČT art.cz | programov: 101
 cz | CTSport.cz | ČT Sport.cz | programov: 30
 cz | CTVDlaCiebie.cz | CTV Dla Ciebie.cz | programov: 21
 cz | Canal24Horas.cz | Canal 24 Horas.cz | programov: 16
 cz | CanalPlusAction.cz | Canal+ Action.cz | programov: 17
-cz | Canale5.cz | Canale 5.cz | programov: 43
+cz | Canale5.cz | Canale 5.cz | programov: 40
 cz | Carousel.cz | Carousel.cz | programov: 32
 cz | CarsAndStarsTV.cz | Cars & Stars TV.cz | programov: 0
-cz | CartoonNetwork.cz | Cartoon Network.cz | programov: 125
-cz | CartoonNetworkPlusTCM.cz | Cartoon Network+TCM.cz | programov: 125
-cz | Cartoonito.cz | Cartoonito.cz | programov: 138
-cz | Channel4.cz | Channel 4.cz | programov: 40
+cz | CartoonNetwork.cz | Cartoon Network.cz | programov: 123
+cz | CartoonNetworkPlusTCM.cz | Cartoon Network+TCM.cz | programov: 123
+cz | Cartoonito.cz | Cartoonito.cz | programov: 135
+cz | Channel4.cz | Channel 4.cz | programov: 39
 cz | CineStarComedy.cz | CineStar Comedy.cz | programov: 14
-cz | CineStarTV1.cz | CineStar TV 1.cz | programov: 16
+cz | CineStarTV1.cz | CineStar TV 1.cz | programov: 15
 cz | CineStarTV2.cz | CineStar TV 2.cz | programov: 14
-cz | CineStarTVActionAndThriller.cz | CineStar TV Action & Thriller.cz | programov: 15
+cz | CineStarTVActionAndThriller.cz | CineStar TV Action & Thriller.cz | programov: 14
 cz | CineStarTVFantasy.cz | CineStar TV Fantasy.cz | programov: 11
 cz | Cinemax.cz | Cinemax.cz | programov: 18
 cz | Cinemax2.cz | Cinemax 2.cz | programov: 16
 cz | ClassicPraha.cz | Classic Praha.cz | programov: 12
-cz | ComedyCentral.cz | Comedy Central.cz | programov: 57
+cz | ComedyCentral.cz | Comedy Central.cz | programov: 56
 cz | CoolTV.cz | Cool TV.cz | programov: 28
 cz | CountryRadio.cz | Country Radio.cz | programov: 11
-cz | Credo.cz | Credo.cz | programov: 49
-cz | CrimePlusInvestigation.cz | Crime + Investigation.cz | programov: 41
-cz | CurrentTime.cz | Current time.cz | programov: 37
+cz | Credo.cz | Credo.cz | programov: 48
+cz | CrimePlusInvestigation.cz | Crime + Investigation.cz | programov: 40
+cz | CurrentTime.cz | Current time.cz | programov: 36
 cz | DIM.cz | DIM.cz | programov: 0
-cz | DJazz.cz | DJazz.cz | programov: 38
+cz | DJazz.cz | DJazz.cz | programov: 36
 cz | DMSat.cz | DM Sat.cz | programov: 20
 cz | DOKUTV.cz | DOKUTV.cz | programov: 20
-cz | DUSKTV.cz | DUSK TV.cz | programov: 64
-cz | DVTV.cz | DVTV.cz | programov: 22
-cz | DVTVExtra.cz | DVTV Extra.cz | programov: 38
+cz | DUSKTV.cz | DUSK TV.cz | programov: 62
+cz | DVTV.cz | DVTV.cz | programov: 21
+cz | DVTVExtra.cz | DVTV Extra.cz | programov: 37
 cz | Dacha.cz | Dacha.cz | programov: 0
 cz | DanceRadio.cz | Dance Radio.cz | programov: 13
 cz | DasErste.cz | Das Erste.cz | programov: 36
 cz | DeluxeLounge.cz | Deluxe Lounge.cz | programov: 7
 cz | DeluxeMusic.cz | Deluxe Music.cz | programov: 20
-cz | Desire.cz | Desire.cz | programov: 74
-cz | DeutscheWelle.cz | Deutsche Welle.cz | programov: 82
+cz | Desire.cz | Desire.cz | programov: 72
+cz | DeutscheWelle.cz | Deutsche Welle.cz | programov: 81
 cz | DiscoveryChannel.cz | Discovery Channel.cz | programov: 29
-cz | DisneyChannel.cz | Disney Channel.cz | programov: 81
-cz | DisneyJunior.cz | Disney Junior.cz | programov: 120
-cz | Dizi.cz | Dizi.cz | programov: 27
+cz | DisneyChannel.cz | Disney Channel.cz | programov: 78
+cz | DisneyJunior.cz | Disney Junior.cz | programov: 118
+cz | Dizi.cz | Dizi.cz | programov: 26
 cz | DniproTV.cz | DniproTV.cz | programov: 0
-cz | DocuBox.cz | DocuBox.cz | programov: 53
-cz | DomKino.cz | Dom Kino.cz | programov: 13
+cz | DocuBox.cz | DocuBox.cz | programov: 52
+cz | DomKino.cz | Dom Kino.cz | programov: 12
 cz | DomKinoPremium.cz | Dom Kino Premium.cz | programov: 15
-cz | Doma.cz | Doma.cz | programov: 34
-cz | DomaTV.cz | Doma TV.cz | programov: 36
+cz | Doma.cz | Doma.cz | programov: 33
+cz | DomaTV.cz | Doma TV.cz | programov: 35
 cz | DorcelTV.cz | Dorcel TV.cz | programov: 24
-cz | DorcelXXX.cz | Dorcel XXX.cz | programov: 23
-cz | DreamPorn.cz | Dream Porn.cz | programov: 55
-cz | DuckTv.cz | duck tv.cz | programov: 25
-cz | DucktvPlus.cz | ducktv plus.cz | programov: 26
-cz | Duna.cz | Duna.cz | programov: 64
-cz | DunaWorld.cz | Duna World.cz | programov: 58
-cz | Dvojka.cz | Dvojka.cz | programov: 63
+cz | DorcelXXX.cz | Dorcel XXX.cz | programov: 22
+cz | DreamPorn.cz | Dream Porn.cz | programov: 54
+cz | DuckTv.cz | duck tv.cz | programov: 24
+cz | DucktvPlus.cz | ducktv plus.cz | programov: 25
+cz | Duna.cz | Duna.cz | programov: 60
+cz | DunaWorld.cz | Duna World.cz | programov: 56
+cz | Dvojka.cz | Dvojka.cz | programov: 58
 cz | E4HDUK.cz | E4 HD UK.cz | programov: 42
 cz | EEntertainment.cz | E! Entertainment.cz | programov: 30
-cz | EWTN.cz | EWTN.cz | programov: 50
+cz | EWTN.cz | EWTN.cz | programov: 48
 cz | EZOTV.cz | EZO TV.cz | programov: 28
 cz | Echo24.cz | Echo24.cz | programov: 5
 cz | ElevenSports1.cz | Eleven Sports 1.cz | programov: 28
 cz | ElevenSports2.cz | Eleven Sports 2.cz | programov: 22
 cz | ElevenSports3.cz | Eleven Sports 3.cz | programov: 26
 cz | ElevenSports4.cz | Eleven Sports 4.cz | programov: 22
-cz | EnglishClubTV.cz | English Club TV.cz | programov: 199
-cz | Erox.cz | Erox.cz | programov: 45
-cz | Eroxxx.cz | Eroxxx.cz | programov: 28
+cz | EnglishClubTV.cz | English Club TV.cz | programov: 195
+cz | Erox.cz | Erox.cz | programov: 43
+cz | Eroxxx.cz | Eroxxx.cz | programov: 27
 cz | EspresoTV.cz | Espreso TV.cz | programov: 0
 cz | Eurochannel.cz | Eurochannel.cz | programov: 18
-cz | Euronews.cz | Euronews.cz | programov: 107
+cz | Euronews.cz | Euronews.cz | programov: 104
 cz | Europa2.cz | Europa 2.cz | programov: 7
 cz | Eurosport1.cz | Eurosport 1.cz | programov: 19
 cz | Eurosport2.cz | Eurosport 2.cz | programov: 25
@@ -213,20 +213,20 @@ cz | Extasy.cz | Extasy.cz | programov: 14
 cz | Extasy4KPlatinum.cz | Extasy 4K Platinum.cz | programov: 14
 cz | ExtraTV.cz | Extra TV.cz | programov: 28
 cz | ExtremeSports.cz | Extreme Sports.cz | programov: 26
-cz | FASTAndFUNBOX.cz | FAST & FUNBOX.cz | programov: 56
-cz | FEM3.cz | FEM3.cz | programov: 44
-cz | FILMBOXHU.cz | FILMBOX HU.cz | programov: 22
-cz | FILMBOXPlusComedy.cz | FILMBOX+ comedy.cz | programov: 25
+cz | FASTAndFUNBOX.cz | FAST & FUNBOX.cz | programov: 55
+cz | FEM3.cz | FEM3.cz | programov: 42
+cz | FILMBOXHU.cz | FILMBOX HU.cz | programov: 21
+cz | FILMBOXPlusComedy.cz | FILMBOX+ comedy.cz | programov: 24
 cz | FILMBOXPlusEmotion.cz | FILMBOX+ emotion.cz | programov: 17
-cz | FILMBOXPlusHits.cz | FILMBOX+ hits.cz | programov: 20
-cz | FILMBOXPlusOne.cz | FILMBOX+ one.cz | programov: 18
+cz | FILMBOXPlusHits.cz | FILMBOX+ hits.cz | programov: 19
+cz | FILMBOXPlusOne.cz | FILMBOX+ one.cz | programov: 17
 cz | FILMBOXPlusloveAndcrime.cz | FILMBOX+ loveAndcrime.cz | programov: 19
 cz | FX.cz | FX.cz | programov: 29
-cz | FXComedy.cz | FX Comedy.cz | programov: 54
+cz | FXComedy.cz | FX Comedy.cz | programov: 52
 cz | FajnRadio.cz | Fajn radio.cz | programov: 9
 cz | FashionBox.cz | FashionBox.cz | programov: 33
-cz | FashionTVFMEN.cz | Fashion TV F.MEN.cz | programov: 55
-cz | FighTime.cz | FighTime.cz | programov: 13
+cz | FashionTVFMEN.cz | Fashion TV F.MEN.cz | programov: 54
+cz | FighTime.cz | FighTime.cz | programov: 12
 cz | FightBox.cz | FightBox.cz | programov: 21
 cz | Film4.cz | Film 4.cz | programov: 12
 cz | FilmEurope.cz | Film Europe.cz | programov: 15
@@ -240,45 +240,45 @@ cz | FishingAndHunting.cz | Fishing And Hunting.cz | programov: 8
 cz | Florena.cz | Florena.cz | programov: 14
 cz | FokusTV.cz | Fokus TV.cz | programov: 37
 cz | Folklorika.cz | Folklorika.cz | programov: 30
-cz | FoodNetwork.cz | Food Network.cz | programov: 39
-cz | France2.cz | France2.cz | programov: 41
-cz | France24.cz | France24.cz | programov: 115
-cz | France24EN.cz | France24 EN.cz | programov: 122
-cz | France3.cz | France3.cz | programov: 42
-cz | France4.cz | France4.cz | programov: 98
-cz | France5.cz | France5.cz | programov: 88
+cz | FoodNetwork.cz | Food Network.cz | programov: 38
+cz | France2.cz | France2.cz | programov: 40
+cz | France24.cz | France24.cz | programov: 112
+cz | France24EN.cz | France24 EN.cz | programov: 119
+cz | France3.cz | France3.cz | programov: 41
+cz | France4.cz | France4.cz | programov: 93
+cz | France5.cz | France5.cz | programov: 83
 cz | Freedom.cz | Freedom.cz | programov: 0
 cz | Frekvence1.cz | Frekvence 1.cz | programov: 0
-cz | Fuel.cz | Fuel.cz | programov: 47
+cz | Fuel.cz | Fuel.cz | programov: 46
 cz | FunRadio.cz | Fun rádio.cz | programov: 9
-cz | GINXeSportsTV.cz | GINX eSports TV.cz | programov: 33
+cz | GINXeSportsTV.cz | GINX eSports TV.cz | programov: 32
 cz | GOODTIMES.cz | GOOD TIMES.cz | programov: 15
-cz | GOSPELTV.cz | GOSPEL TV.cz | programov: 43
+cz | GOSPELTV.cz | GOSPEL TV.cz | programov: 42
 cz | GP1.cz | GP1.cz | programov: 14
-cz | Galaxy.cz | Galaxy.cz | programov: 19
+cz | Galaxy.cz | Galaxy.cz | programov: 18
 cz | Gametoon.cz | Gametoon.cz | programov: 37
-cz | GolfChannel.cz | Golf Channel.cz | programov: 15
+cz | GolfChannel.cz | Golf Channel.cz | programov: 14
 cz | HBO.cz | HBO.cz | programov: 19
 cz | HBO2.cz | HBO 2.cz | programov: 20
 cz | HBO3.cz | HBO 3.cz | programov: 22
 cz | HGTV.cz | HGTV.cz | programov: 42
 cz | HRFernsehen.cz | HR-fernsehen.cz | programov: 47
-cz | HRT1.cz | HRT 1.cz | programov: 53
+cz | HRT1.cz | HRT 1.cz | programov: 51
 cz | HRT2.cz | HRT 2.cz | programov: 31
-cz | HRT3.cz | HRT 3.cz | programov: 93
-cz | HRT4.cz | HRT 4.cz | programov: 137
-cz | HRTInternational.cz | HRT International.cz | programov: 58
+cz | HRT3.cz | HRT 3.cz | programov: 90
+cz | HRT4.cz | HRT 4.cz | programov: 135
+cz | HRTInternational.cz | HRT International.cz | programov: 55
 cz | HaHaTV.cz | HaHa TV.cz | programov: 28
 cz | HappyRadio.cz | Happy Radio.cz | programov: 14
 cz | HirTV.cz | Hír TV.cz | programov: 32
-cz | History.cz | History.cz | programov: 38
-cz | History2.cz | History2.cz | programov: 37
-cz | HistoryChannel.cz | History Channel.cz | programov: 38
+cz | History.cz | History.cz | programov: 37
+cz | History2.cz | History2.cz | programov: 35
+cz | HistoryChannel.cz | History Channel.cz | programov: 37
 cz | HobbyTV.cz | Hobby TV.cz | programov: 41
-cz | HomeTV.cz | Home TV.cz | programov: 38
-cz | Hope.cz | Hope.cz | programov: 51
-cz | Hustler.cz | Hustler.cz | programov: 26
-cz | HustlerTV.cz | Hustler TV.cz | programov: 23
+cz | HomeTV.cz | Home TV.cz | programov: 37
+cz | Hope.cz | Hope.cz | programov: 50
+cz | Hustler.cz | Hustler.cz | programov: 25
+cz | HustlerTV.cz | Hustler TV.cz | programov: 22
 cz | ICTV.cz | ICTV.cz | programov: 0
 cz | ICTV2.cz | ICTV2.cz | programov: 0
 cz | ICTbusinessTV.cz | ICTbusiness TV.cz | programov: 17
@@ -286,95 +286,95 @@ cz | ID.cz | ID.cz | programov: 28
 cz | ITV.cz | ITV.cz | programov: 0
 cz | ITV2.cz | ITV2.cz | programov: 0
 cz | ITVHDLondon.cz | ITV HD London.cz | programov: 25
-cz | Impuls.cz | Impuls.cz | programov: 33
+cz | Impuls.cz | Impuls.cz | programov: 31
 cz | Inter.cz | Inter.cz | programov: 28
 cz | InterPlus.cz | Inter Plus.cz | programov: 0
 cz | Iris.cz | Iris.cz | programov: 0
-cz | Italia1.cz | Italia 1.cz | programov: 39
-cz | Italia2.cz | Italia 2.cz | programov: 62
+cz | Italia1.cz | Italia 1.cz | programov: 38
+cz | Italia2.cz | Italia 2.cz | programov: 61
 cz | IzauraTV.cz | Izaura TV.cz | programov: 28
-cz | JOJ.cz | JOJ.cz | programov: 28
-cz | JOJ24.cz | JOJ 24.cz | programov: 33
+cz | JOJ.cz | JOJ.cz | programov: 27
+cz | JOJ24.cz | JOJ 24.cz | programov: 32
 cz | JOJCinema.cz | JOJ Cinema.cz | programov: 16
 cz | JOJFamily.cz | JOJ Family.cz | programov: 33
 cz | JOJKRIMI.cz | JOJ KRIMI.cz | programov: 24
 cz | JOJPlus.cz | JOJ Plus.cz | programov: 23
 cz | JOJSport.cz | JOJ Šport.cz | programov: 14
-cz | JOJSport2.cz | JOJ Šport 2.cz | programov: 13
+cz | JOJSport2.cz | JOJ Šport 2.cz | programov: 12
 cz | JOJSvet.cz | JOJ Svět.cz | programov: 30
-cz | Jadran.cz | Jadran.cz | programov: 49
+cz | Jadran.cz | Jadran.cz | programov: 46
 cz | Jazz.cz | Jazz.cz | programov: 12
 cz | JazzPremium.cz | Jazz Premium.cz | programov: 12
 cz | Jednotka.cz | Jednotka.cz | programov: 40
-cz | JihoceskaTelevize.cz | Jihočeská televize.cz | programov: 55
-cz | JimJam.cz | Jim Jam.cz | programov: 178
-cz | Jojko.cz | Jojko.cz | programov: 105
+cz | JihoceskaTelevize.cz | Jihočeská televize.cz | programov: 54
+cz | JimJam.cz | Jim Jam.cz | programov: 172
+cz | Jojko.cz | Jojko.cz | programov: 102
 cz | Jugoton.cz | Jugoton.cz | programov: 18
 cz | JuniorMusic.cz | Junior Music.cz | programov: 8
-cz | JurnalTVMoldova.cz | Jurnal TV Moldova.cz | programov: 21
+cz | JurnalTVMoldova.cz | Jurnal TV Moldova.cz | programov: 20
 cz | KBSWorld.cz | KBS World.cz | programov: 34
 cz | KIKA.cz | KI KA.cz | programov: 0
 cz | KINOTV.cz | KINOTV.cz | programov: 15
 cz | KOSICEDNES.cz | KOŠICE:DNES.cz | programov: 6
 cz | KVIFFTV.cz | KVIFF TV.cz | programov: 9
-cz | Kabel1.cz | Kabel1.cz | programov: 30
-cz | Kanal1.cz | Kanal 1.cz | programov: 34
-cz | Kanal1Sport.cz | Kanal1 Sport.cz | programov: 47
+cz | Kabel1.cz | Kabel1.cz | programov: 29
+cz | Kanal1.cz | Kanal 1.cz | programov: 33
+cz | Kanal1Sport.cz | Kanal1 Sport.cz | programov: 46
 cz | Kanal1Xtra.cz | Kanal1 Xtra.cz | programov: 37
 cz | Kanal24.cz | Kanal 24.cz | programov: 0
 cz | KanalRI.cz | Kanal RI.cz | programov: 33
-cz | KinoBarrandov.cz | Kino Barrandov.cz | programov: 26
-cz | KinoPolska.cz | Kino Polska.cz | programov: 26
+cz | KinoBarrandov.cz | Kino Barrandov.cz | programov: 25
+cz | KinoPolska.cz | Kino Polska.cz | programov: 25
 cz | Kiss98.cz | Kiss 98.cz | programov: 7
 cz | KissMorava.cz | Kiss Morava.cz | programov: 7
 cz | KlapeITambure.cz | Klape i Tambure.cz | programov: 7
 cz | Klasik.cz | Klasik.cz | programov: 22
-cz | Kolyokklub.cz | Kolyokklub.cz | programov: 104
+cz | Kolyokklub.cz | Kolyokklub.cz | programov: 99
 cz | Krb.cz | Krb.cz | programov: 28
 cz | KusKus.cz | Kus Kus.cz | programov: 0
 cz | Kyiv24.cz | Kyiv24.cz | programov: 0
-cz | LA5.cz | LA5.cz | programov: 32
+cz | LA5.cz | LA5.cz | programov: 30
 cz | LEOTV.cz | LEO TV.cz | programov: 17
 cz | LUXETV.cz | LUXE TV.cz | programov: 0
 cz | LalaTV.cz | Lala TV.cz | programov: 18
 cz | LangLab.cz | LangLab.cz | programov: 28
-cz | LaudatoTV.cz | Laudato TV.cz | programov: 58
+cz | LaudatoTV.cz | Laudato TV.cz | programov: 57
 cz | Leo.cz | Leo.cz | programov: 17
 cz | LeoTVGold.cz | Leo TV Gold.cz | programov: 14
 cz | LifeTV.cz | LifeTV.cz | programov: 27
 cz | LingoToons.cz | LingoToons.cz | programov: 28
 cz | Liptov.cz | Liptov.cz | programov: 28
-cz | LoveNature.cz | Love Nature.cz | programov: 32
+cz | LoveNature.cz | Love Nature.cz | programov: 31
 cz | Lumen.cz | Lumen.cz | programov: 0
 cz | Lux.cz | Lux.cz | programov: 47
-cz | M1.cz | M1.cz | programov: 56
-cz | M2.cz | M2.cz | programov: 112
+cz | M1.cz | M1.cz | programov: 53
+cz | M2.cz | M2.cz | programov: 109
 cz | M4Sport.cz | M4 Sport.cz | programov: 29
-cz | M5.cz | M5.cz | programov: 49
-cz | MDR.cz | MDR.cz | programov: 42
+cz | M5.cz | M5.cz | programov: 48
+cz | MDR.cz | MDR.cz | programov: 40
 cz | MEZZOLive.cz | MEZZO Live.cz | programov: 22
-cz | MTV.cz | MTV.cz | programov: 50
-cz | MTVEurope.cz | MTV Europe.cz | programov: 50
-cz | MTVPolska.cz | MTV Polska.cz | programov: 50
+cz | MTV.cz | MTV.cz | programov: 48
+cz | MTVEurope.cz | MTV Europe.cz | programov: 48
+cz | MTVPolska.cz | MTV Polska.cz | programov: 48
 cz | MTVUK.cz | MTV UK.cz | programov: 37
 cz | Markiza.cz | Markíza.cz | programov: 24
 cz | MarkizaInternational.cz | Markíza International.cz | programov: 27
 cz | MarkizaKLASIK.cz | Markíza KLASIK.cz | programov: 29
-cz | MarkizaKRIMI.cz | Markíza KRIMI.cz | programov: 30
-cz | MediasetExtra.cz | Mediaset Extra.cz | programov: 26
-cz | MenTV.cz | Men TV.cz | programov: 79
+cz | MarkizaKRIMI.cz | Markíza KRIMI.cz | programov: 29
+cz | MediasetExtra.cz | Mediaset Extra.cz | programov: 25
+cz | MenTV.cz | Men TV.cz | programov: 77
 cz | MestskaTelevizeTrnava.cz | Městská televize Trnava.cz | programov: 41
-cz | MestskaTeleviziaRuzomberok.cz | Mestská televízia Ružomberok.cz | programov: 66
-cz | Mezzo.cz | Mezzo.cz | programov: 24
-cz | MiniTV.cz | Mini TV.cz | programov: 83
-cz | Minimax.cz | Minimax.cz | programov: 82
+cz | MestskaTeleviziaRuzomberok.cz | Mestská televízia Ružomberok.cz | programov: 65
+cz | Mezzo.cz | Mezzo.cz | programov: 22
+cz | MiniTV.cz | Mini TV.cz | programov: 81
+cz | Minimax.cz | Minimax.cz | programov: 81
 cz | Mixtape.cz | Mixtape.cz | programov: 9
 cz | MnamTV.cz | Mňam TV.cz | programov: 41
-cz | MnauTV.cz | Mňau TV.cz | programov: 51
-cz | Moonbug.cz | Moonbug.cz | programov: 55
+cz | MnauTV.cz | Mňau TV.cz | programov: 50
+cz | Moonbug.cz | Moonbug.cz | programov: 54
 cz | More4.cz | More 4.cz | programov: 27
-cz | MotorvisionPlus.cz | Motorvision+.cz | programov: 52
-cz | Motowizja.cz | Motowizja.cz | programov: 37
+cz | MotorvisionPlus.cz | Motorvision+.cz | programov: 50
+cz | Motowizja.cz | Motowizja.cz | programov: 36
 cz | Moziklub.cz | Moziklub.cz | programov: 14
 cz | MusicBox.cz | Music Box.cz | programov: 28
 cz | MusicBoxClassic.cz | Music Box Classic.cz | programov: 28
@@ -383,229 +383,229 @@ cz | MusicBoxHits.cz | Music Box Hits.cz | programov: 32
 cz | MusicBoxSexy.cz | Music Box Sexy.cz | programov: 28
 cz | MuzsikaTV.cz | Muzsika TV.cz | programov: 29
 cz | Muzvar.cz | Muzvar.cz | programov: 0
-cz | NASATV.cz | NAŠA TV.cz | programov: 52
-cz | NDRFernsehen.cz | NDR Fernsehen.cz | programov: 39
-cz | NHKWorldTV.cz | NHK World TV.cz | programov: 101
-cz | NICKJRTHORCZ.cz | NICK JR THOR CZ.cz | programov: 89
+cz | NASATV.cz | NAŠA TV.cz | programov: 51
+cz | NDRFernsehen.cz | NDR Fernsehen.cz | programov: 37
+cz | NHKWorldTV.cz | NHK World TV.cz | programov: 98
+cz | NICKJRTHORCZ.cz | NICK JR THOR CZ.cz | programov: 87
 cz | NONSTOP.cz | NON STOP.cz | programov: 28
 cz | NOVAAD.cz | NOVA AD.cz | programov: 33
 cz | NTN.cz | NTN.cz | programov: 16
 cz | NTv.cz | n-tv.cz | programov: 57
-cz | NatGeoWild.cz | Nat Geo Wild.cz | programov: 50
-cz | NationalGeographic.cz | National Geographic.cz | programov: 34
-cz | NationalGeographicWild.cz | National Geographic Wild.cz | programov: 50
-cz | NauticalChannel.cz | Nautical Channel.cz | programov: 54
+cz | NatGeoWild.cz | Nat Geo Wild.cz | programov: 48
+cz | NationalGeographic.cz | National Geographic.cz | programov: 33
+cz | NationalGeographicWild.cz | National Geographic Wild.cz | programov: 48
+cz | NauticalChannel.cz | Nautical Channel.cz | programov: 53
 cz | NewChannel.cz | New Channel.cz | programov: 0
 cz | News24.cz | News24.cz | programov: 43
 cz | NewsmaxTV.cz | Newsmax TV.cz | programov: 23
-cz | NickJr.cz | Nick Jr.cz | programov: 107
-cz | NickToons.cz | NickToons.cz | programov: 86
-cz | Nickelodeon.cz | Nickelodeon.cz | programov: 81
-cz | NickelodeonJUNIOR.cz | Nickelodeon JUNIOR.cz | programov: 89
-cz | NikiJunior.cz | Niki Junior.cz | programov: 121
-cz | NikiKids.cz | Niki Kids.cz | programov: 79
+cz | NickJr.cz | Nick Jr.cz | programov: 105
+cz | NickToons.cz | NickToons.cz | programov: 84
+cz | Nickelodeon.cz | Nickelodeon.cz | programov: 79
+cz | NickelodeonJUNIOR.cz | Nickelodeon JUNIOR.cz | programov: 87
+cz | NikiJunior.cz | Niki Junior.cz | programov: 117
+cz | NikiKids.cz | Niki Kids.cz | programov: 77
 cz | Noe.cz | Noe.cz | programov: 43
-cz | NoePlus.cz | Noe+.cz | programov: 41
-cz | NovaAction.cz | Nova Action.cz | programov: 43
+cz | NoePlus.cz | Noe+.cz | programov: 40
+cz | NovaAction.cz | Nova Action.cz | programov: 42
 cz | NovaCINEMA.cz | Nova CINEMA.cz | programov: 17
-cz | NovaFun.cz | Nova Fun.cz | programov: 65
+cz | NovaFun.cz | Nova Fun.cz | programov: 63
 cz | NovaInternational.cz | Nova International.cz | programov: 39
 cz | NovaKrimi.cz | Nova Krimi.cz | programov: 31
-cz | NovaLady.cz | Nova Lady.cz | programov: 31
+cz | NovaLady.cz | Nova Lady.cz | programov: 29
 cz | NovaPula.cz | Nova Pula.cz | programov: 26
-cz | NovaSport1.cz | Nova Sport 1.cz | programov: 32
+cz | NovaSport1.cz | Nova Sport 1.cz | programov: 31
 cz | NovaSport2.cz | Nova Sport 2.cz | programov: 14
 cz | NovaSport3.cz | Nova Sport 3.cz | programov: 17
 cz | NovaSport4.cz | Nova Sport 4.cz | programov: 16
 cz | NovaSport5.cz | Nova Sport 5.cz | programov: 15
 cz | NovaSport6.cz | Nova Sport 6.cz | programov: 17
-cz | NovaTV.cz | Nova TV.cz | programov: 34
-cz | NovelaTv.cz | Novela tv.cz | programov: 40
+cz | NovaTV.cz | Nova TV.cz | programov: 33
+cz | NovelaTv.cz | Novela tv.cz | programov: 39
 cz | NutaTV.cz | Nuta TV.cz | programov: 0
 cz | O2Info1.cz | O2 Info 1.cz | programov: 28
 cz | OCE.cz | OCE.cz | programov: 0
 cz | OCKOBlack.cz | ÓČKO Black.cz | programov: 9
 cz | OIKTV.cz | OIK TV.cz | programov: 0
-cz | ORF1.cz | ORF1.cz | programov: 61
-cz | ORF2.cz | ORF2.cz | programov: 70
-cz | ORF3.cz | ORF3.cz | programov: 35
+cz | ORF1.cz | ORF1.cz | programov: 59
+cz | ORF2.cz | ORF2.cz | programov: 68
+cz | ORF3.cz | ORF3.cz | programov: 34
 cz | OTV.cz | OTV.cz | programov: 38
 cz | Ocko.cz | Óčko.cz | programov: 24
 cz | OckoExpres.cz | Óčko Expres.cz | programov: 11
 cz | OckoSTAR.cz | Óčko STAR.cz | programov: 13
-cz | OneplaySport1.cz | Oneplay Sport 1.cz | programov: 16
+cz | OneplaySport1.cz | Oneplay Sport 1.cz | programov: 15
 cz | OneplaySport2.cz | Oneplay Sport 2.cz | programov: 12
 cz | OneplaySport3.cz | Oneplay Sport 3.cz | programov: 19
 cz | OneplaySport4.cz | Oneplay Sport 4.cz | programov: 13
 cz | OneplaySportMD8.cz | Oneplay Sport MD8.cz | programov: 0
 cz | Osjecka.cz | Osječka.cz | programov: 24
-cz | OutdoorChannel.cz | Outdoor Channel.cz | programov: 53
+cz | OutdoorChannel.cz | Outdoor Channel.cz | programov: 52
 cz | PREMIERSPORT2CZ.cz | PREMIER SPORT 2 CZ.cz | programov: 9
-cz | PRO7.cz | PRO 7.cz | programov: 43
+cz | PRO7.cz | PRO 7.cz | programov: 42
 cz | ParamountNetwork.cz | Paramount Network.cz | programov: 20
 cz | ParkTV.cz | Park TV.cz | programov: 28
-cz | PassionXXX.cz | Passion XXX.cz | programov: 50
+cz | PassionXXX.cz | Passion XXX.cz | programov: 48
 cz | PaxTV.cz | Pax TV.cz | programov: 36
 cz | Phoenix.cz | Phoenix.cz | programov: 30
-cz | PickTV.cz | Pick TV.cz | programov: 42
+cz | PickTV.cz | Pick TV.cz | programov: 41
 cz | PlavaVinkovacka.cz | Plava Vinkovačka.cz | programov: 58
-cz | PlayboyTV.cz | Playboy TV.cz | programov: 75
+cz | PlayboyTV.cz | Playboy TV.cz | programov: 71
 cz | Pobeda.cz | Pobeda.cz | programov: 10
-cz | Poehali.cz | Poehali.cz | programov: 38
-cz | PolarTV.cz | Polar TV.cz | programov: 215
+cz | Poehali.cz | Poehali.cz | programov: 37
+cz | PolarTV.cz | Polar TV.cz | programov: 210
 cz | PoloTV.cz | Polo TV.cz | programov: 33
-cz | Polonia.cz | Polonia.cz | programov: 42
-cz | Polonia1.cz | Polonia 1.cz | programov: 44
+cz | Polonia.cz | Polonia.cz | programov: 40
+cz | Polonia1.cz | Polonia 1.cz | programov: 43
 cz | Polsat.cz | Polsat.cz | programov: 26
-cz | Polsat2.cz | Polsat 2.cz | programov: 37
-cz | PolsatCafe.cz | Polsat Café.cz | programov: 32
-cz | PolsatComedyCentralExtra.cz | Polsat Comedy Central Extra.cz | programov: 49
+cz | Polsat2.cz | Polsat 2.cz | programov: 36
+cz | PolsatCafe.cz | Polsat Café.cz | programov: 31
+cz | PolsatComedyCentralExtra.cz | Polsat Comedy Central Extra.cz | programov: 48
 cz | PolsatNews.cz | Polsat News.cz | programov: 39
-cz | PolsatNews2.cz | Polsat News 2.cz | programov: 33
-cz | PolsatPlay.cz | Polsat Play.cz | programov: 36
-cz | PolsatViasatExplore.cz | Polsat Viasat Explore.cz | programov: 30
-cz | PolsatViasatHistory.cz | Polsat Viasat History.cz | programov: 28
-cz | PolsatViasatNature.cz | Polsat Viasat Nature.cz | programov: 28
+cz | PolsatNews2.cz | Polsat News 2.cz | programov: 32
+cz | PolsatPlay.cz | Polsat Play.cz | programov: 35
+cz | PolsatViasatExplore.cz | Polsat Viasat Explore.cz | programov: 29
+cz | PolsatViasatHistory.cz | Polsat Viasat History.cz | programov: 27
+cz | PolsatViasatNature.cz | Polsat Viasat Nature.cz | programov: 27
 cz | PoslaneckaSnemovnaCR.cz | Poslanecká sněmovna ČR.cz | programov: 10
 cz | PoslaneckaSnemovnaTiskovky.cz | Poslanecká sněmovna tiskovky.cz | programov: 28
 cz | PowerTV.cz | Power TV.cz | programov: 29
-cz | PrahaTV.cz | Praha TV.cz | programov: 80
+cz | PrahaTV.cz | Praha TV.cz | programov: 78
 cz | PremierSport1.cz | Premier Sport 1.cz | programov: 12
 cz | PremierSport2.cz | Premier Sport 2.cz | programov: 12
 cz | PremierSport3.cz | Premier Sport 3.cz | programov: 20
-cz | Premium.cz | Premium.cz | programov: 38
+cz | Premium.cz | Premium.cz | programov: 37
 cz | PrimaAD.cz | Prima AD.cz | programov: 34
-cz | PrimaCool.cz | Prima Cool.cz | programov: 45
+cz | PrimaCool.cz | Prima Cool.cz | programov: 44
 cz | PrimaKrimi.cz | Prima Krimi.cz | programov: 24
-cz | PrimaLOVE.cz | Prima LOVE.cz | programov: 27
+cz | PrimaLOVE.cz | Prima LOVE.cz | programov: 26
 cz | PrimaMAX.cz | Prima MAX.cz | programov: 18
-cz | PrimaShow.cz | Prima Show.cz | programov: 37
+cz | PrimaShow.cz | Prima Show.cz | programov: 35
 cz | PrimaSport.cz | Prima Sport.cz | programov: 25
-cz | PrimaStar.cz | Prima Star.cz | programov: 28
+cz | PrimaStar.cz | Prima Star.cz | programov: 27
 cz | PrimaZoom.cz | Prima Zoom.cz | programov: 29
 cz | PrimeFight.cz | Prime Fight.cz | programov: 9
 cz | PrivateTV.cz | Private TV.cz | programov: 12
 cz | Pryamyy.cz | Pryamyy.cz | programov: 0
-cz | Puls2.cz | Puls 2.cz | programov: 63
-cz | PureBabes.cz | Pure Babes.cz | programov: 93
+cz | Puls2.cz | Puls 2.cz | programov: 61
+cz | PureBabes.cz | Pure Babes.cz | programov: 91
 cz | RBBBerlin.cz | RBB Berlin.cz | programov: 36
-cz | RTL.cz | RTL.cz | programov: 35
+cz | RTL.cz | RTL.cz | programov: 34
 cz | RTL2.cz | RTL 2.cz | programov: 0
 cz | RTLAdria.cz | RTL Adria.cz | programov: 25
 cz | RTLCrime.cz | RTL Crime.cz | programov: 26
-cz | RTLGold.cz | RTL Gold.cz | programov: 31
+cz | RTLGold.cz | RTL Gold.cz | programov: 30
 cz | RTLKlub.cz | RTL klub.cz | programov: 27
-cz | RTLKockica.cz | RTL Kockica.cz | programov: 97
-cz | RTLLiving.cz | RTL Living.cz | programov: 34
-cz | RTLNitro.cz | RTL Nitro.cz | programov: 36
-cz | RTLOtthon.cz | RTL Otthon.cz | programov: 27
-cz | RTLPassion.cz | RTL Passion.cz | programov: 35
+cz | RTLKockica.cz | RTL Kockica.cz | programov: 95
+cz | RTLLiving.cz | RTL Living.cz | programov: 33
+cz | RTLNitro.cz | RTL Nitro.cz | programov: 35
+cz | RTLOtthon.cz | RTL Otthon.cz | programov: 26
+cz | RTLPassion.cz | RTL Passion.cz | programov: 34
 cz | RTLPlus.cz | RTL+.cz | programov: 12
 cz | RTM.cz | RTM.cz | programov: 28
-cz | RTMPlusLiberecko.cz | RTM plus Liberecko.cz | programov: 113
+cz | RTMPlusLiberecko.cz | RTM plus Liberecko.cz | programov: 109
 cz | RTSSvet.cz | RTS Svet.cz | programov: 45
 cz | RTUstecko.cz | RT Ústecko.cz | programov: 77
 cz | RTVPD.cz | RTV PD.cz | programov: 28
 cz | Rada.cz | Rada.cz | programov: 28
-cz | Radio7.cz | Radio7.cz | programov: 28
+cz | Radio7.cz | Radio7.cz | programov: 27
 cz | RadioBeat.cz | Radio Beat.cz | programov: 11
 cz | RadioBlanik.cz | Rádio Blaník.cz | programov: 10
 cz | RadioExpres.cz | Radio Expres.cz | programov: 9
-cz | RadioJunior.cz | Radio Junior.cz | programov: 62
+cz | RadioJunior.cz | Radio Junior.cz | programov: 61
 cz | RadioLiptov.cz | Rádio Liptov.cz | programov: 10
 cz | RadioMaria.cz | Rádio Mária.cz | programov: 0
 cz | RadioMelody.cz | Rádio Melody.cz | programov: 7
 cz | RadioMetropole.cz | Radio Metropole.cz | programov: 9
-cz | RadioProglas.cz | Radio Proglas.cz | programov: 49
+cz | RadioProglas.cz | Radio Proglas.cz | programov: 47
 cz | RadioROCK.cz | Rádio ROCK.cz | programov: 7
 cz | RadioSiTy.cz | Rádio SiTy.cz | programov: 44
 cz | RadioVIVA.cz | Rádio VIVA.cz | programov: 9
 cz | RadioVlna.cz | Rádio Vlna.cz | programov: 14
 cz | RadioWOW.cz | Radio WOW.cz | programov: 10
-cz | RadiozurnalSport.cz | Radiožurnál Sport.cz | programov: 64
-cz | Rai1.cz | Rai 1.cz | programov: 43
-cz | Rai2.cz | Rai 2.cz | programov: 8
-cz | Rai5.cz | Rai 5.cz | programov: 34
+cz | RadiozurnalSport.cz | Radiožurnál Sport.cz | programov: 63
+cz | Rai1.cz | Rai 1.cz | programov: 41
+cz | Rai2.cz | Rai 2.cz | programov: 5
+cz | Rai5.cz | Rai 5.cz | programov: 33
 cz | RaiDue.cz | Rai Due.cz | programov: 40
 cz | RaiMovie.cz | Rai Movie.cz | programov: 17
-cz | RaiNews.cz | Rai News.cz | programov: 85
-cz | RaiPremium.cz | Rai Premium.cz | programov: 27
-cz | RaiSport1.cz | Rai Sport 1.cz | programov: 25
-cz | RaiStoria.cz | Rai Storia.cz | programov: 47
+cz | RaiNews.cz | Rai News.cz | programov: 82
+cz | RaiPremium.cz | Rai Premium.cz | programov: 26
+cz | RaiSport1.cz | Rai Sport 1.cz | programov: 24
+cz | RaiStoria.cz | Rai Storia.cz | programov: 46
 cz | RaiTre.cz | Rai Tre.cz | programov: 41
-cz | RaiUno.cz | Rai Uno.cz | programov: 43
-cz | RaiYoyo.cz | Rai Yoyo.cz | programov: 190
-cz | RealityKingsTV.cz | Reality Kings TV.cz | programov: 75
-cz | Rebel.cz | Rebel.cz | programov: 17
+cz | RaiUno.cz | Rai Uno.cz | programov: 41
+cz | RaiYoyo.cz | Rai Yoyo.cz | programov: 186
+cz | RealityKingsTV.cz | Reality Kings TV.cz | programov: 73
+cz | Rebel.cz | Rebel.cz | programov: 16
 cz | RedBullTV.cz | Red Bull TV.cz | programov: 0
 cz | Redlight.cz | Redlight.cz | programov: 17
 cz | RegioTV.cz | Régió TV.cz | programov: 28
 cz | Relax.cz | Relax.cz | programov: 29
-cz | RemontyTV.cz | RemontyTV.cz | programov: 35
-cz | Republika.cz | Republika.cz | programov: 43
-cz | Rete4.cz | Rete 4.cz | programov: 28
+cz | RemontyTV.cz | RemontyTV.cz | programov: 34
+cz | Republika.cz | Republika.cz | programov: 42
+cz | Rete4.cz | Rete 4.cz | programov: 27
 cz | RetroMusic.cz | Retro Music.cz | programov: 18
-cz | RiKTV.cz | RiK TV.cz | programov: 104
+cz | RiKTV.cz | RiK TV.cz | programov: 101
 cz | RockRadio.cz | Rock radio.cz | programov: 0
 cz | RockovaRepublika.cz | Rocková republika.cz | programov: 10
 cz | Romana.cz | Romana.cz | programov: 28
-cz | RomanceTV.cz | Romance TV.cz | programov: 23
-cz | Russia24.cz | Russia 24.cz | programov: 171
-cz | RussiaToday.cz | Russia Today.cz | programov: 55
-cz | RussianTravelGuide.cz | Russian Travel Guide.cz | programov: 57
+cz | RomanceTV.cz | Romance TV.cz | programov: 22
+cz | Russia24.cz | Russia 24.cz | programov: 167
+cz | RussiaToday.cz | Russia Today.cz | programov: 54
+cz | RussianTravelGuide.cz | Russian Travel Guide.cz | programov: 56
 cz | RybalkaTV.cz | Rybalka TV.cz | programov: 0
 cz | SAT1.cz | SAT 1.cz | programov: 26
-cz | SAT1Gold.cz | SAT1 Gold.cz | programov: 35
+cz | SAT1Gold.cz | SAT1 Gold.cz | programov: 34
 cz | SENZITV.cz | SENZI TV.cz | programov: 15
-cz | SEZNAMTV.cz | SEZNAM TV.cz | programov: 26
-cz | SHORTS.cz | SHORTS.cz | programov: 34
-cz | SRO1Slovensko.cz | SRO1 - Slovensko.cz | programov: 235
-cz | SRO2ReginaStred.cz | SRO2 - Regina Stred.cz | programov: 100
-cz | SRO2ReginaVychod.cz | SRO2 - Regina Východ.cz | programov: 94
-cz | SRO2ReginaZapad.cz | SRO2 - Regina Západ.cz | programov: 113
-cz | SRO3Devin.cz | SRO3 - Devín.cz | programov: 52
+cz | SEZNAMTV.cz | SEZNAM TV.cz | programov: 25
+cz | SHORTS.cz | SHORTS.cz | programov: 33
+cz | SRO1Slovensko.cz | SRO1 - Slovensko.cz | programov: 227
+cz | SRO2ReginaStred.cz | SRO2 - Regina Stred.cz | programov: 96
+cz | SRO2ReginaVychod.cz | SRO2 - Regina Východ.cz | programov: 89
+cz | SRO2ReginaZapad.cz | SRO2 - Regina Západ.cz | programov: 108
+cz | SRO3Devin.cz | SRO3 - Devín.cz | programov: 51
 cz | SRO4RadioFM.cz | SRO4 - Radio FM.cz | programov: 14
-cz | SRO5Patria.cz | SRO5 - Patria.cz | programov: 79
-cz | SRO6SlovakiaInternational.cz | SRO6 - Slovakia International.cz | programov: 55
-cz | SRO8Litera.cz | SRO8 - Litera.cz | programov: 46
+cz | SRO5Patria.cz | SRO5 - Patria.cz | programov: 74
+cz | SRO6SlovakiaInternational.cz | SRO6 - Slovakia International.cz | programov: 54
+cz | SRO8Litera.cz | SRO8 - Litera.cz | programov: 45
 cz | STB.cz | STB.cz | programov: 0
-cz | STVR24.cz | STVR 24.cz | programov: 53
-cz | STVRSport.cz | STVR Šport.cz | programov: 32
+cz | STVR24.cz | STVR 24.cz | programov: 52
+cz | STVRSport.cz | STVR Šport.cz | programov: 31
 cz | SWRFernsehen.cz | SWR Fernsehen.cz | programov: 38
-cz | Severka.cz | Severka.cz | programov: 55
-cz | SeznamCzTV.cz | Seznam.cz TV.cz | programov: 26
+cz | Severka.cz | Severka.cz | programov: 54
+cz | SeznamCzTV.cz | Seznam.cz TV.cz | programov: 25
 cz | ShiftTV.cz | Shift TV.cz | programov: 52
-cz | ShowTV.cz | Show TV.cz | programov: 41
+cz | ShowTV.cz | Show TV.cz | programov: 40
 cz | SiravaTV.cz | Šírava TV.cz | programov: 28
-cz | Sixx.cz | Sixx.cz | programov: 31
-cz | SkveleTV.cz | Skvelé TV.cz | programov: 35
-cz | Sky1HDUK.cz | Sky1 HD UK.cz | programov: 32
+cz | Sixx.cz | Sixx.cz | programov: 30
+cz | SkveleTV.cz | Skvelé TV.cz | programov: 33
+cz | Sky1HDUK.cz | Sky1 HD UK.cz | programov: 31
 cz | SkyArts.cz | Sky Arts.cz | programov: 32
 cz | SkyAtlanticHDUK.cz | Sky Atlantic HD UK.cz | programov: 27
 cz | SkyLiving.cz | Sky Living.cz | programov: 34
-cz | SkyMoviesActionAndAdventure.cz | Sky Movies Action & Adventure.cz | programov: 15
+cz | SkyMoviesActionAndAdventure.cz | Sky Movies Action & Adventure.cz | programov: 14
 cz | SkyMoviesComedy.cz | Sky Movies Comedy.cz | programov: 15
 cz | SkyMoviesCrimeAndThriller.cz | Sky Movies Crime & Thriller.cz | programov: 13
 cz | SkyMoviesDramaAndRomance.cz | Sky Movies Drama & Romance.cz | programov: 14
 cz | SkyMoviesFamily.cz | Sky Movies Family.cz | programov: 16
 cz | SkyMoviesGreats.cz | Sky Movies Greats.cz | programov: 15
-cz | SkyMoviesPremiere.cz | Sky Movies Premiere.cz | programov: 17
-cz | SkyMoviesSelect.cz | Sky Movies Select.cz | programov: 17
+cz | SkyMoviesPremiere.cz | Sky Movies Premiere.cz | programov: 16
+cz | SkyMoviesSelect.cz | Sky Movies Select.cz | programov: 16
 cz | SkyMoviesShowcase.cz | Sky Movies Showcase.cz | programov: 18
 cz | SkyNews.cz | Sky news.cz | programov: 45
 cz | SkySciFiAndHorror.cz | Sky SciFi & Horror.cz | programov: 17
 cz | SkySports1.cz | Sky Sports 1.cz | programov: 25
-cz | SkySports2.cz | Sky Sports 2.cz | programov: 30
-cz | SkySports3.cz | Sky Sports 3.cz | programov: 39
-cz | SkySports4.cz | Sky Sports 4.cz | programov: 28
-cz | SkySports5.cz | Sky Sports 5.cz | programov: 42
+cz | SkySports2.cz | Sky Sports 2.cz | programov: 28
+cz | SkySports3.cz | Sky Sports 3.cz | programov: 36
+cz | SkySports4.cz | Sky Sports 4.cz | programov: 27
+cz | SkySports5.cz | Sky Sports 5.cz | programov: 41
 cz | SkySportsNews.cz | Sky Sports News.cz | programov: 29
 cz | SlagerOriginal.cz | Šláger Originál.cz | programov: 15
 cz | SlagerTV.cz | Sláger TV.cz | programov: 27
 cz | SlagrMuzika.cz | Šlágr Muzika.cz | programov: 26
 cz | SlavonskaTV.cz | Slavonska TV.cz | programov: 42
-cz | Slovacko.cz | Slovácko.cz | programov: 144
-cz | Slovenija1.cz | Slovenija 1.cz | programov: 58
+cz | Slovacko.cz | Slovácko.cz | programov: 140
+cz | Slovenija1.cz | Slovenija 1.cz | programov: 56
 cz | Slovenija2.cz | Slovenija 2.cz | programov: 21
 cz | Slovenija3.cz | Slovenija 3.cz | programov: 14
 cz | SorozatPlus.cz | Sorozat+.cz | programov: 28
@@ -616,12 +616,12 @@ cz | Sport1.cz | Sport1.cz | programov: 19
 cz | Sport2.cz | Sport2.cz | programov: 16
 cz | SportowaTV.cz | Sportowa TV.cz | programov: 15
 cz | SportskaTV.cz | Sportska TV.cz | programov: 20
-cz | StarChannel.cz | Star Channel.cz | programov: 32
+cz | StarChannel.cz | Star Channel.cz | programov: 31
 cz | StarCinema.cz | Star Cinema.cz | programov: 0
 cz | StarCrime.cz | Star Crime.cz | programov: 27
-cz | StarLife.cz | Star Life.cz | programov: 39
-cz | StarMovies.cz | Star Movies.cz | programov: 16
-cz | StarmaxCZSK.cz | Starmax CZ-SK.cz | programov: 22
+cz | StarLife.cz | Star Life.cz | programov: 37
+cz | StarMovies.cz | Star Movies.cz | programov: 15
+cz | StarmaxCZSK.cz | Starmax CZ-SK.cz | programov: 21
 cz | StarmaxComedy.cz | Starmax Comedy.cz | programov: 18
 cz | StarmaxFamily.cz | Starmax Family.cz | programov: 21
 cz | StarsTV.cz | Stars TV.cz | programov: 16
@@ -630,292 +630,292 @@ cz | Story4.cz | Story4.cz | programov: 23
 cz | StrikeTV.cz | Strike TV.cz | programov: 31
 cz | SundanceTV.cz | Sundance TV.cz | programov: 0
 cz | SuperOne.cz | Super One.cz | programov: 14
-cz | SuperPolsat.cz | Super Polsat.cz | programov: 34
-cz | SuperRTL.cz | Super RTL.cz | programov: 84
-cz | SuperTV2.cz | SuperTV2.cz | programov: 29
-cz | TA3.cz | TA3.cz | programov: 53
-cz | TBNPolska.cz | TBN Polska.cz | programov: 45
-cz | TCM.cz | TCM.cz | programov: 25
+cz | SuperPolsat.cz | Super Polsat.cz | programov: 33
+cz | SuperRTL.cz | Super RTL.cz | programov: 80
+cz | SuperTV2.cz | SuperTV2.cz | programov: 28
+cz | TA3.cz | TA3.cz | programov: 52
+cz | TBNPolska.cz | TBN Polska.cz | programov: 44
+cz | TCM.cz | TCM.cz | programov: 24
 cz | TDT.cz | TDT.cz | programov: 0
 cz | TF1.cz | TF1.cz | programov: 31
-cz | THEHISTORYCHANNEL.cz | THE HISTORY CHANNEL.cz | programov: 38
+cz | THEHISTORYCHANNEL.cz | THE HISTORY CHANNEL.cz | programov: 37
 cz | TIK.cz | TIK.cz | programov: 11
 cz | TLC.cz | TLC.cz | programov: 22
 cz | TMC.cz | TMC.cz | programov: 22
 cz | TNLive.cz | TN Live.cz | programov: 41
 cz | TNTKids.cz | TNT Kids.cz | programov: 28
-cz | TRAVELXP.cz | TRAVEL XP.cz | programov: 55
-cz | TRTWorld.cz | TRT World.cz | programov: 51
+cz | TRAVELXP.cz | TRAVEL XP.cz | programov: 54
+cz | TRTWorld.cz | TRT World.cz | programov: 50
 cz | TTV.cz | TTV.cz | programov: 42
-cz | TV2.cz | TV2.cz | programov: 27
-cz | TV2Sef.cz | TV2 Séf.cz | programov: 36
+cz | TV2.cz | TV2.cz | programov: 26
+cz | TV2Sef.cz | TV2 Séf.cz | programov: 35
 cz | TV4.cz | TV4.cz | programov: 31
-cz | TV5MONDE.cz | TV5 MONDE.cz | programov: 63
-cz | TV6.cz | TV6.cz | programov: 36
-cz | TV7.cz | TV7.cz | programov: 102
-cz | TVBARRANDOV.cz | TV BARRANDOV.cz | programov: 30
+cz | TV5MONDE.cz | TV5 MONDE.cz | programov: 59
+cz | TV6.cz | TV6.cz | programov: 35
+cz | TV7.cz | TV7.cz | programov: 99
+cz | TVBARRANDOV.cz | TV BARRANDOV.cz | programov: 29
 cz | TVBratislava.cz | TV Bratislava.cz | programov: 28
-cz | TVBrno1.cz | TV Brno 1.cz | programov: 136
-cz | TVC.cz | TVC.cz | programov: 44
-cz | TVCGSAT.cz | TVCG SAT.cz | programov: 60
-cz | TVDAJTO.cz | TV DAJTO.cz | programov: 35
+cz | TVBrno1.cz | TV Brno 1.cz | programov: 133
+cz | TVC.cz | TVC.cz | programov: 42
+cz | TVCGSAT.cz | TVCG SAT.cz | programov: 59
+cz | TVDAJTO.cz | TV DAJTO.cz | programov: 34
 cz | TVDoktor.cz | TV Doktor.cz | programov: 0
 cz | TVE.cz | TVE.cz | programov: 0
 cz | TVHronka.cz | TV Hronka.cz | programov: 28
-cz | TVKezmarok.cz | TV Kežmarok.cz | programov: 31
+cz | TVKezmarok.cz | TV Kežmarok.cz | programov: 30
 cz | TVLUX.cz | TV LUX.cz | programov: 0
-cz | TVLevoca.cz | TV Levoča.cz | programov: 55
+cz | TVLevoca.cz | TV Levoča.cz | programov: 54
 cz | TVMorava.cz | TV Morava.cz | programov: 28
-cz | TVN.cz | TVN.cz | programov: 28
-cz | TVN24.cz | TVN24.cz | programov: 60
-cz | TVN24BiS.cz | TVN24 BiS.cz | programov: 38
-cz | TVN7.cz | TVN7.cz | programov: 26
+cz | TVN.cz | TVN.cz | programov: 27
+cz | TVN24.cz | TVN24.cz | programov: 59
+cz | TVN24BiS.cz | TVN24 BiS.cz | programov: 37
+cz | TVN7.cz | TVN7.cz | programov: 25
 cz | TVNRSR.cz | TV NR SR.cz | programov: 28
-cz | TVNTurbo.cz | TVN Turbo.cz | programov: 42
+cz | TVNTurbo.cz | TVN Turbo.cz | programov: 40
 cz | TVNoe.cz | TV Noe.cz | programov: 49
 cz | TVOSEM.cz | TV OSEM.cz | programov: 17
-cz | TVOkazje.cz | TV Okazje.cz | programov: 145
-cz | TVP.cz | TVP.cz | programov: 38
+cz | TVOkazje.cz | TV Okazje.cz | programov: 141
+cz | TVP.cz | TVP.cz | programov: 37
 cz | TVP1.cz | TVP 1.cz | programov: 51
-cz | TVP2.cz | TVP 2.cz | programov: 35
-cz | TVP3Katowice.cz | TVP3 Katowice.cz | programov: 87
-cz | TVPABC.cz | TVP ABC.cz | programov: 80
-cz | TVPHistoria.cz | TVP Historia.cz | programov: 49
-cz | TVPInfo.cz | TVP Info.cz | programov: 100
-cz | TVPKultura.cz | TVP Kultura.cz | programov: 29
-cz | TVPRozrywka.cz | TVP Rozrywka.cz | programov: 41
-cz | TVPSeriale.cz | TVP Seriale.cz | programov: 41
-cz | TVPSport.cz | TVP Sport.cz | programov: 24
-cz | TVPWorld.cz | TVP World.cz | programov: 125
+cz | TVP2.cz | TVP 2.cz | programov: 34
+cz | TVP3Katowice.cz | TVP3 Katowice.cz | programov: 85
+cz | TVPABC.cz | TVP ABC.cz | programov: 77
+cz | TVPHistoria.cz | TVP Historia.cz | programov: 47
+cz | TVPInfo.cz | TVP Info.cz | programov: 93
+cz | TVPKultura.cz | TVP Kultura.cz | programov: 26
+cz | TVPRozrywka.cz | TVP Rozrywka.cz | programov: 40
+cz | TVPSeriale.cz | TVP Seriale.cz | programov: 39
+cz | TVPSport.cz | TVP Sport.cz | programov: 23
+cz | TVPWorld.cz | TVP World.cz | programov: 123
 cz | TVPaprika.cz | TV Paprika.cz | programov: 33
-cz | TVPovazie.cz | TV Považie.cz | programov: 63
+cz | TVPovazie.cz | TV Považie.cz | programov: 62
 cz | TVPuls.cz | TV Puls.cz | programov: 26
-cz | TVRAJ.cz | TV RAJ.cz | programov: 58
-cz | TVRIK.cz | TV RIK.cz | programov: 104
+cz | TVRAJ.cz | TV RAJ.cz | programov: 56
+cz | TVRIK.cz | TV RIK.cz | programov: 101
 cz | TVS.cz | TVS.cz | programov: 23
-cz | TVSEN.cz | TV SEN.cz | programov: 64
-cz | TVT.cz | TVT.cz | programov: 40
+cz | TVSEN.cz | TV SEN.cz | programov: 63
+cz | TVT.cz | TVT.cz | programov: 39
 cz | TVTrwam.cz | TV Trwam.cz | programov: 71
 cz | Tagesschau24.cz | tagesschau24.cz | programov: 36
-cz | TeenNick.cz | TeenNick.cz | programov: 61
+cz | TeenNick.cz | TeenNick.cz | programov: 60
 cz | Tele5.cz | Tele5.cz | programov: 32
 cz | Telecafe.cz | Telecafe.cz | programov: 0
-cz | TelevizePrerov.cz | Televize Přerov.cz | programov: 15
-cz | TelevizeSeznam.cz | Televize Seznam.cz | programov: 26
-cz | TeleviziaDolnyKubin.cz | Televízia Dolný Kubín.cz | programov: 55
+cz | TelevizePrerov.cz | Televize Přerov.cz | programov: 14
+cz | TelevizeSeznam.cz | Televize Seznam.cz | programov: 25
+cz | TeleviziaDolnyKubin.cz | Televízia Dolný Kubín.cz | programov: 54
 cz | TelewizjaBiznesowa.cz | Telewizja Biznesowa.cz | programov: 0
-cz | TelewizjaRepublika.cz | Telewizja Republika.cz | programov: 70
-cz | ToonKids.cz | Toon Kids.cz | programov: 123
+cz | TelewizjaRepublika.cz | Telewizja Republika.cz | programov: 69
+cz | ToonKids.cz | Toon Kids.cz | programov: 119
 cz | TopKids.cz | Top Kids.cz | programov: 71
 cz | TravelChannel.cz | Travel Channel.cz | programov: 28
-cz | TrueAmateurs.cz | True Amateurs.cz | programov: 76
-cz | TrueCrime.cz | True Crime.cz | programov: 30
-cz | TurboTV.cz | Turbo TV.cz | programov: 58
+cz | TrueAmateurs.cz | True Amateurs.cz | programov: 74
+cz | TrueCrime.cz | True Crime.cz | programov: 29
+cz | TurboTV.cz | Turbo TV.cz | programov: 56
 cz | TwojaTV.cz | Twoja TV.cz | programov: 8
 cz | UTV.cz | ÚTV.cz | programov: 14
-cz | V1.cz | V1.cz | programov: 206
-cz | VOX.cz | VOX.cz | programov: 32
+cz | V1.cz | V1.cz | programov: 201
+cz | VOX.cz | VOX.cz | programov: 31
 cz | VREMYA.cz | VREMYA.cz | programov: 3
 cz | VantageClassic.cz | Vantage Classic.cz | programov: 18
 cz | VantageDance.cz | Vantage Dance.cz | programov: 11
 cz | VantageMusic.cz | Vantage Music.cz | programov: 23
 cz | VantageRock.cz | Vantage Rock.cz | programov: 10
-cz | Vega.cz | Vega.cz | programov: 55
+cz | Vega.cz | Vega.cz | programov: 54
 cz | ViasatEpicDrama.cz | Viasat Epic Drama.cz | programov: 24
-cz | ViasatExplore.cz | Viasat Explore.cz | programov: 30
+cz | ViasatExplore.cz | Viasat Explore.cz | programov: 29
 cz | ViasatHistory.cz | Viasat History.cz | programov: 26
-cz | ViasatKino.cz | Viasat Kino.cz | programov: 13
-cz | ViasatNature.cz | Viasat Nature.cz | programov: 26
+cz | ViasatKino.cz | Viasat Kino.cz | programov: 12
+cz | ViasatNature.cz | Viasat Nature.cz | programov: 25
 cz | VivaRussia.cz | Viva Russia.cz | programov: 20
-cz | VolantTv.cz | volant tv.cz | programov: 39
+cz | VolantTv.cz | volant tv.cz | programov: 38
 cz | WDRFernsehen.cz | WDR Fernsehen.cz | programov: 15
 cz | WP.cz | WP.cz | programov: 35
-cz | WarnerTV.cz | Warner TV.cz | programov: 39
-cz | WaterPlanet.cz | Water Planet.cz | programov: 56
-cz | Welt.cz | Welt.cz | programov: 84
+cz | WarnerTV.cz | Warner TV.cz | programov: 38
+cz | WaterPlanet.cz | Water Planet.cz | programov: 54
+cz | Welt.cz | Welt.cz | programov: 80
 cz | XtremeTV.cz | Xtreme TV.cz | programov: 34
 cz | YachtingTV.cz | Yachting TV.cz | programov: 17
-cz | Z1.cz | Z1.cz | programov: 51
-cz | ZAK.cz | ZAK.cz | programov: 55
-cz | ZAKTV.cz | ZAK TV.cz | programov: 55
+cz | Z1.cz | Z1.cz | programov: 50
+cz | ZAK.cz | ZAK.cz | programov: 54
+cz | ZAKTV.cz | ZAK TV.cz | programov: 54
 cz | ZDF.cz | ZDF.cz | programov: 29
-cz | ZDFINFOKANAL.cz | ZDF INFOKANAL.cz | programov: 40
-cz | ZDFneo.cz | ZDFneo.cz | programov: 36
+cz | ZDFINFOKANAL.cz | ZDF INFOKANAL.cz | programov: 38
+cz | ZDFneo.cz | ZDFneo.cz | programov: 35
 cz | ZOOM.cz | ZOOM.cz | programov: 29
-cz | ZapadoslovenskaTelevizia.cz | Západoslovenská televízia.cz | programov: 19
-cz | ZdravaTV.cz | Zdrava TV.cz | programov: 54
-cz | Zemplin.cz | Zemplín.cz | programov: 69
+cz | ZapadoslovenskaTelevizia.cz | Západoslovenská televízia.cz | programov: 18
+cz | ZdravaTV.cz | Zdrava TV.cz | programov: 53
+cz | Zemplin.cz | Zemplín.cz | programov: 66
 cz | Zero.cz | Zero.cz | programov: 28
-cz | dlaCiebieTv.cz | dlaCiebie tv.cz | programov: 53
+cz | dlaCiebieTv.cz | dlaCiebie tv.cz | programov: 52
 cz | iCONCERTS.cz | iCONCERTS.cz | programov: 26
-cz | regionyPlus.cz | regiony+.cz | programov: 82
-cz | wPolsce24.cz | wPolsce24.cz | programov: 38
-g | Dvojka.sk | Dvojka.sk | programov: 130
-g | JOJKRIMI.sk | JOJ KRIMI.sk | programov: 67
+cz | regionyPlus.cz | regiony+.cz | programov: 80
+cz | wPolsce24.cz | wPolsce24.cz | programov: 37
+g | Dvojka.sk | Dvojka.sk | programov: 125
+g | JOJKRIMI.sk | JOJ KRIMI.sk | programov: 66
 g | JOJPlus.sk | JOJ Plus.sk | programov: 54
 g | Jednotka.sk | Jednotka.sk | programov: 93
-g | TVJOJ.sk | TV JOJ.sk | programov: 72
-sk | 24.sk | 24.sk | programov: 100
+g | TVJOJ.sk | TV JOJ.sk | programov: 71
+sk | 24.sk | 24.sk | programov: 99
 sk | 360TuneBox.sk | 360Tune box.sk | programov: 54
-sk | A11.sk | A11.sk | programov: 72
-sk | AMC.sk | AMC.sk | programov: 37
-sk | ATV.sk | ATV.sk | programov: 60
+sk | A11.sk | A11.sk | programov: 71
+sk | AMC.sk | AMC.sk | programov: 35
+sk | ATV.sk | ATV.sk | programov: 59
 sk | ATVZiarNadHronom.sk | ATV Ziar nad Hronom.sk | programov: 18
-sk | AXN.sk | AXN.sk | programov: 57
+sk | AXN.sk | AXN.sk | programov: 56
 sk | AXNBlack.sk | AXN Black.sk | programov: 56
-sk | AXNWhite.sk | AXN White.sk | programov: 49
+sk | AXNWhite.sk | AXN White.sk | programov: 48
 sk | AlJazeera.sk | Al Jazeera.sk | programov: 82
-sk | AlJazeeraEnglish.sk | Al Jazeera English.sk | programov: 84
-sk | AnimalPlanet.sk | Animal Planet.sk | programov: 65
-sk | ArenaSport1.sk | Arena Sport 1.sk | programov: 89
+sk | AlJazeeraEnglish.sk | Al Jazeera English.sk | programov: 83
+sk | AnimalPlanet.sk | Animal Planet.sk | programov: 64
+sk | ArenaSport1.sk | Arena Sport 1.sk | programov: 88
 sk | ArenaSport2.sk | Arena Sport 2.sk | programov: 69
 sk | ArirangTV.sk | Arirang TV.sk | programov: 0
-sk | AutoMotorUndSport.sk | Auto Motor und Sport.sk | programov: 133
+sk | AutoMotorUndSport.sk | Auto Motor und Sport.sk | programov: 131
 sk | BBCEarth.sk | BBC Earth.sk | programov: 53
 sk | BBCFirst.sk | BBC First.sk | programov: 56
-sk | BBCNews.sk | BBC News.sk | programov: 117
-sk | BabesTV.sk | Babes TV.sk | programov: 153
-sk | BabyTV.sk | Baby TV.sk | programov: 797
-sk | BangU.sk | Bang U.sk | programov: 144
+sk | BBCNews.sk | BBC News.sk | programov: 116
+sk | BabesTV.sk | Babes TV.sk | programov: 151
+sk | BabyTV.sk | Baby TV.sk | programov: 789
+sk | BangU.sk | Bang U.sk | programov: 142
 sk | BanovskaTV.sk | Banovska TV.sk | programov: 18
 sk | BardejovskaTV.sk | Bardejovska TV.sk | programov: 18
 sk | BarrandovKrimi.sk | Barrandov Krimi.sk | programov: 51
-sk | BarrandovTV.sk | Barrandov TV.sk | programov: 58
-sk | BlueHustler.sk | Blue Hustler.sk | programov: 63
-sk | BrazzersTV.sk | Brazzers TV.sk | programov: 148
-sk | CANALPlus.sk | CANAL+.sk | programov: 45
+sk | BarrandovTV.sk | Barrandov TV.sk | programov: 57
+sk | BlueHustler.sk | Blue Hustler.sk | programov: 62
+sk | BrazzersTV.sk | Brazzers TV.sk | programov: 146
+sk | CANALPlus.sk | CANAL+.sk | programov: 44
 sk | CANALPlusAction.sk | CANAL+ Action.sk | programov: 35
-sk | CANALPlusClassics.sk | CANAL+ Classics.sk | programov: 33
-sk | CANALPlusCrime.sk | CANAL+ Crime.sk | programov: 59
+sk | CANALPlusClassics.sk | CANAL+ Classics.sk | programov: 32
+sk | CANALPlusCrime.sk | CANAL+ Crime.sk | programov: 58
 sk | CANALPlusDrama.sk | CANAL+ Drama.sk | programov: 48
 sk | CANALPlusSport.sk | CANAL+ Sport.sk | programov: 42
-sk | CANALPlusSport2.sk | CANAL+ Sport 2.sk | programov: 28
+sk | CANALPlusSport2.sk | CANAL+ Sport 2.sk | programov: 27
 sk | CANALPlusSport3.sk | CANAL+ Sport 3.sk | programov: 18
 sk | CANALPlusSport4.sk | CANAL+ Sport 4.sk | programov: 18
 sk | CANALPlusSport5.sk | CANAL+ Sport 5.sk | programov: 18
 sk | CANALPlusSport6.sk | CANAL+ Sport 6.sk | programov: 18
 sk | CANALPlusSport7.sk | CANAL+ Sport 7.sk | programov: 18
 sk | CANALPlusSport8.sk | CANAL+ Sport 8.sk | programov: 18
-sk | CETV.sk | CETV.sk | programov: 107
-sk | CGTN.sk | CGTN.sk | programov: 103
-sk | CGTNDocumentary.sk | CGTN Documentary.sk | programov: 81
+sk | CETV.sk | CETV.sk | programov: 106
+sk | CGTN.sk | CGTN.sk | programov: 101
+sk | CGTNDocumentary.sk | CGTN Documentary.sk | programov: 80
 sk | CHERRYLADYTV.sk | CHERRY LADY TV.sk | programov: 27
-sk | CNBCEurope.sk | CNBC Europe.sk | programov: 99
+sk | CNBCEurope.sk | CNBC Europe.sk | programov: 98
 sk | CNN.sk | CNN.sk | programov: 68
 sk | CNNIntlEurope.sk | CNN Intl. Europe.sk | programov: 68
 sk | CNNPrimaNews.sk | CNN Prima News.sk | programov: 59
-sk | CSFilmCSHorror.sk | CS Film-CS Horror.sk | programov: 81
+sk | CSFilmCSHorror.sk | CS Film-CS Horror.sk | programov: 78
 sk | CSHistory.sk | CS History.sk | programov: 53
 sk | CSMystery.sk | CS Mystery.sk | programov: 54
 sk | CT1.sk | CT 1.sk | programov: 68
 sk | CT2.sk | CT 2.sk | programov: 69
 sk | CT24.sk | CT 24.sk | programov: 113
-sk | CTDArt.sk | CT :D/art.sk | programov: 199
-sk | CTDCTArt.sk | ČT :D - ČT art.sk | programov: 199
-sk | Canal24Horas.sk | Canal 24 Horas.sk | programov: 48
-sk | CartoonNetwork.sk | Cartoon Network.sk | programov: 243
-sk | Cartoonito.sk | Cartoonito.sk | programov: 265
+sk | CTDArt.sk | CT :D/art.sk | programov: 196
+sk | CTDCTArt.sk | ČT :D - ČT art.sk | programov: 196
+sk | Canal24Horas.sk | Canal 24 Horas.sk | programov: 47
+sk | CartoonNetwork.sk | Cartoon Network.sk | programov: 241
+sk | Cartoonito.sk | Cartoonito.sk | programov: 262
 sk | Cinemax.sk | Cinemax.sk | programov: 35
 sk | Cinemax2.sk | Cinemax 2.sk | programov: 31
 sk | Cool.sk | Cool.sk | programov: 54
 sk | CoolTV.sk | Cool TV.sk | programov: 54
-sk | CrimeAndInvestigation.sk | Crime & Investigation.sk | programov: 79
+sk | CrimeAndInvestigation.sk | Crime & Investigation.sk | programov: 78
 sk | CurrentTimeEn.sk | Current Time English.sk | programov: 73
-sk | CurrentTimeRu.sk | Current Time Cyrillic.sk | programov: 74
-sk | DETSKEKINO.sk | DETSKÉ KINO.sk | programov: 446
-sk | DORCELXXX.sk | DORCEL XXX.sk | programov: 42
-sk | DSTV.sk | DSTV.sk | programov: 201
+sk | CurrentTimeRu.sk | Current Time Cyrillic.sk | programov: 73
+sk | DETSKEKINO.sk | DETSKÉ KINO.sk | programov: 433
+sk | DORCELXXX.sk | DORCEL XXX.sk | programov: 41
+sk | DSTV.sk | DSTV.sk | programov: 199
 sk | DTV.sk | DTV.sk | programov: 14
-sk | DVTVEXTRA.sk | DVTV EXTRA.sk | programov: 62
-sk | Dajto.sk | Dajto.sk | programov: 69
-sk | Desire.sk | Desire.sk | programov: 144
-sk | DeutscheWelle.sk | Deutsche Welle.sk | programov: 165
+sk | DVTVEXTRA.sk | DVTV EXTRA.sk | programov: 61
+sk | Dajto.sk | Dajto.sk | programov: 68
+sk | Desire.sk | Desire.sk | programov: 142
+sk | DeutscheWelle.sk | Deutsche Welle.sk | programov: 164
 sk | DiscoveryChannel.sk | Discovery Channel.sk | programov: 57
-sk | Disney.sk | Disney.sk | programov: 157
-sk | DisneyChannel.sk | Disney Channel.sk | programov: 157
-sk | DisneyJunior.sk | Disney Junior.sk | programov: 239
-sk | DocuBox.sk | DocuBox.sk | programov: 93
+sk | Disney.sk | Disney.sk | programov: 154
+sk | DisneyChannel.sk | Disney Channel.sk | programov: 154
+sk | DisneyJunior.sk | Disney Junior.sk | programov: 237
+sk | DocuBox.sk | DocuBox.sk | programov: 92
 sk | DoktorTV.sk | Doktor TV.sk | programov: 0
-sk | Doma.sk | Doma.sk | programov: 64
+sk | Doma.sk | Doma.sk | programov: 63
 sk | DorcelTV.sk | Dorcel TV.sk | programov: 48
-sk | DuckTV.sk | Duck TV.sk | programov: 1225
-sk | DuckTVPlus.sk | Duck TV Plus.sk | programov: 1219
-sk | Duna.sk | Duna.sk | programov: 122
-sk | DunaWorld.sk | Duna World.sk | programov: 123
-sk | DuskTV.sk | Dusk TV.sk | programov: 120
-sk | Dvojka.sk | Dvojka.sk | programov: 108
+sk | DuckTV.sk | Duck TV.sk | programov: 1210
+sk | DuckTVPlus.sk | Duck TV Plus.sk | programov: 1205
+sk | Duna.sk | Duna.sk | programov: 118
+sk | DunaWorld.sk | Duna World.sk | programov: 121
+sk | DuskTV.sk | Dusk TV.sk | programov: 118
+sk | Dvojka.sk | Dvojka.sk | programov: 103
 sk | EEntertainment.sk | E! Entertainment.sk | programov: 58
-sk | EnglishClubTV.sk | English Club TV.sk | programov: 385
-sk | EroXXX.sk | Eroxxx.sk | programov: 53
-sk | Erox.sk | Erox.sk | programov: 87
+sk | EnglishClubTV.sk | English Club TV.sk | programov: 381
+sk | EroXXX.sk | Eroxxx.sk | programov: 52
+sk | Erox.sk | Erox.sk | programov: 85
 sk | EspresoTVEn.sk | Espreso TV English.sk | programov: 77
 sk | EspresoTVRu.sk | Espreso TV Cyrillic.sk | programov: 0
 sk | EuronewsHU.sk | Euronews HU.sk | programov: 27
-sk | EuronewsMagyar.sk | Euronews Magyar.sk | programov: 198
+sk | EuronewsMagyar.sk | Euronews Magyar.sk | programov: 196
 sk | Eurosport1.sk | Eurosport 1.sk | programov: 39
 sk | Eurosport2.sk | Eurosport 2.sk | programov: 49
 sk | Extasy.sk | Extasy.sk | programov: 27
 sk | ExtremeSports.sk | Extreme sports.sk | programov: 53
-sk | FEM3.sk | FEM3.sk | programov: 83
-sk | FILMBOXPlusComedy.sk | FILMBOX+ comedy.sk | programov: 47
+sk | FEM3.sk | FEM3.sk | programov: 81
+sk | FILMBOXPlusComedy.sk | FILMBOX+ comedy.sk | programov: 46
 sk | FILMBOXPlusEmotion.sk | FILMBOX+ emotion.sk | programov: 33
 sk | FILMBOXPlusFestival.sk | FILMBOX+ festival.sk | programov: 45
-sk | FILMBOXPlusHits.sk | FILMBOX+ hits.sk | programov: 37
-sk | FILMBOXPlusOne.sk | FILMBOX+ one.sk | programov: 33
+sk | FILMBOXPlusHits.sk | FILMBOX+ hits.sk | programov: 36
+sk | FILMBOXPlusOne.sk | FILMBOX+ one.sk | programov: 32
 sk | FILMBOXPlusloveAndcrime.sk | FILMBOX+ loveAndcrime.sk | programov: 36
 sk | FREEDOM.sk | FREEDOM.sk | programov: 39
-sk | FUELTV.sk | FUEL TV.sk | programov: 90
+sk | FUELTV.sk | FUEL TV.sk | programov: 89
 sk | FashionBox.sk | Fashion Box.sk | programov: 66
-sk | FastAndFunBox.sk | Fast and Fun Box.sk | programov: 110
+sk | FastAndFunBox.sk | Fast and Fun Box.sk | programov: 109
 sk | Fightbox.sk | Fightbox.sk | programov: 39
-sk | Film4.sk | Film 4.sk | programov: 30
+sk | Film4.sk | Film 4.sk | programov: 29
 sk | FilmBoxExtra.sk | FilmBox Extra.sk | programov: 33
-sk | FilmBoxFamily.sk | FilmBox Family.sk | programov: 47
-sk | FilmBoxPremium.sk | FilmBox Premium.sk | programov: 37
+sk | FilmBoxFamily.sk | FilmBox Family.sk | programov: 46
+sk | FilmBoxPremium.sk | FilmBox Premium.sk | programov: 36
 sk | FilmBoxStars.sk | FilmBox Stars.sk | programov: 36
 sk | FilmEurope.sk | Film Europe.sk | programov: 27
 sk | FilmEuropePlus.sk | Film Europe +.sk | programov: 27
 sk | FilmPlus.sk | Film +.sk | programov: 57
 sk | FilmPlusCZ.sk | Film+ CZ.sk | programov: 33
 sk | FilmboxArthouse.sk | FilmBox Arthouse.sk | programov: 45
-sk | FishingAndHunting.sk | Fishing and Hunting.sk | programov: 107
+sk | FishingAndHunting.sk | Fishing and Hunting.sk | programov: 106
 sk | FolklorikaTV.sk | Folklorika TV.sk | programov: 62
-sk | FoodNetwork.sk | Food Network.sk | programov: 71
-sk | France24.sk | France 24.sk | programov: 238
-sk | Galaxy4.sk | Galaxy 4.sk | programov: 36
+sk | FoodNetwork.sk | Food Network.sk | programov: 70
+sk | France24.sk | France 24.sk | programov: 235
+sk | Galaxy4.sk | Galaxy 4.sk | programov: 35
 sk | Gametoon.sk | Gametoon.sk | programov: 74
-sk | GinxeSportsTV.sk | Ginx eSports TV.sk | programov: 62
-sk | GolfChannel.sk | Golf Channel.sk | programov: 31
+sk | GinxeSportsTV.sk | Ginx eSports TV.sk | programov: 61
+sk | GolfChannel.sk | Golf Channel.sk | programov: 30
 sk | HBO.sk | HBO.sk | programov: 34
 sk | HBO2.sk | HBO 2.sk | programov: 36
 sk | HBO3.sk | HBO 3.sk | programov: 45
 sk | HGTV.sk | HGTV.sk | programov: 84
 sk | HirTV.sk | Hír TV.sk | programov: 63
-sk | History2.sk | History 2.sk | programov: 73
-sk | HistoryChannel.sk | History Channel.sk | programov: 74
+sk | History2.sk | History 2.sk | programov: 71
+sk | HistoryChannel.sk | History Channel.sk | programov: 73
 sk | HlohovskaTV.sk | Hlohovska TV.sk | programov: 18
 sk | HobbyTV.sk | Hobby TV.sk | programov: 78
-sk | Hustler.sk | Hustler.sk | programov: 49
-sk | HustlerTV.sk | Hustler TV.sk | programov: 43
+sk | Hustler.sk | Hustler.sk | programov: 48
+sk | HustlerTV.sk | Hustler TV.sk | programov: 42
 sk | ID.sk | ID.sk | programov: 54
-sk | JOJ.sk | JOJ.sk | programov: 57
-sk | JOJ24.sk | JOJ 24.sk | programov: 69
+sk | JOJ.sk | JOJ.sk | programov: 56
+sk | JOJ24.sk | JOJ 24.sk | programov: 68
 sk | JOJCinema.sk | JOJ Cinema.sk | programov: 32
-sk | JOJKRIMI.sk | JOJ KRIMI.sk | programov: 57
+sk | JOJKRIMI.sk | JOJ KRIMI.sk | programov: 56
 sk | JOJPlus.sk | JOJ Plus.sk | programov: 46
 sk | JOJSport.sk | JOJ Šport.sk | programov: 27
-sk | JOJSport2.sk | JOJ Šport 2.sk | programov: 27
+sk | JOJSport2.sk | JOJ Šport 2.sk | programov: 26
 sk | JOJSvet.sk | JOJ Svet.sk | programov: 58
 sk | Jednotka.sk | Jednotka.sk | programov: 75
-sk | JimJam.sk | Jim Jam.sk | programov: 346
-sk | Jojko.sk | Jojko.sk | programov: 203
+sk | JimJam.sk | Jim Jam.sk | programov: 340
+sk | Jojko.sk | Jojko.sk | programov: 200
 sk | KTVKezmarskaTelevizia.sk | KTV Kežmarská televízia.sk | programov: 39
-sk | KabelEins.sk | Kabel Eins.sk | programov: 56
-sk | Kanal1.sk | Kanal 1.sk | programov: 66
-sk | Kanal1Sport.sk | Kanal1 Sport.sk | programov: 91
+sk | KabelEins.sk | Kabel Eins.sk | programov: 55
+sk | Kanal1.sk | Kanal 1.sk | programov: 65
+sk | Kanal1Sport.sk | Kanal1 Sport.sk | programov: 90
 sk | Kanal1Xtra.sk | Kanal1 Xtra.sk | programov: 71
-sk | KinoBarrandov.sk | Kino Barrandov.sk | programov: 54
-sk | Kolyokklub.sk | Kölyökklub.sk | programov: 190
+sk | KinoBarrandov.sk | Kino Barrandov.sk | programov: 53
+sk | Kolyokklub.sk | Kölyökklub.sk | programov: 185
 sk | LaLaTV.sk | LaLa TV.sk | programov: 34
 sk | LangLab.sk | LangLab.sk | programov: 54
 sk | LeoTV.sk | Leo TV.sk | programov: 36
@@ -923,66 +923,66 @@ sk | LeoTVGold.sk | Leo TV Gold.sk | programov: 27
 sk | LevickaTVLTS.sk | Levicka TV LTS.sk | programov: 18
 sk | LifeTV.sk | Life TV.sk | programov: 51
 sk | LingoToons.sk | Lingo Toons.sk | programov: 54
-sk | LoveNature.sk | Love Nature.sk | programov: 61
+sk | LoveNature.sk | Love Nature.sk | programov: 60
 sk | LubovnianskaTV.sk | Lubovnianska TV.sk | programov: 18
 sk | LuxTV.sk | Lux TV.sk | programov: 99
-sk | M1.sk | M1.sk | programov: 101
-sk | M2.sk | M2.sk | programov: 218
+sk | M1.sk | M1.sk | programov: 98
+sk | M2.sk | M2.sk | programov: 215
 sk | M4.sk | M4.sk | programov: 55
 sk | M4Sport.sk | M4 sport.sk | programov: 56
-sk | M5.sk | M5.sk | programov: 83
-sk | MAGIOLIFESTYLE.sk | MAGIO LIFESTYLE.sk | programov: 136
-sk | MAGIOMUSIC.sk | MAGIO MUSIC.sk | programov: 44
+sk | M5.sk | M5.sk | programov: 82
+sk | MAGIOLIFESTYLE.sk | MAGIO LIFESTYLE.sk | programov: 134
+sk | MAGIOMUSIC.sk | MAGIO MUSIC.sk | programov: 43
 sk | MAGIOPOHODA.sk | MAGIO POHODA.sk | programov: 54
-sk | MENTV.sk | MEN TV.sk | programov: 150
-sk | MTVEurope.sk | MTV Europe.sk | programov: 95
+sk | MENTV.sk | MEN TV.sk | programov: 148
+sk | MTVEurope.sk | MTV Europe.sk | programov: 93
 sk | MagioPromo.sk | Magio Promo.sk | programov: 27
-sk | MagyarATV.sk | Magyar ATV.sk | programov: 60
+sk | MagyarATV.sk | Magyar ATV.sk | programov: 59
 sk | Markiza.sk | Markíza.sk | programov: 49
 sk | MarkizaKlasik.sk | Markíza Klasik.sk | programov: 53
-sk | MarkizaKrimi.sk | Markíza KRIMI.sk | programov: 57
+sk | MarkizaKrimi.sk | Markíza KRIMI.sk | programov: 56
 sk | MarkizaPlus1.sk | Markíza +1.sk | programov: 49
-sk | Max4.sk | Max4.sk | programov: 44
+sk | Max4.sk | Max4.sk | programov: 43
 sk | MestskaTVTrnava.sk | Mestska TV Trnava.sk | programov: 18
-sk | Mezzo.sk | Mezzo.sk | programov: 42
-sk | Minimax.sk | Minimax.sk | programov: 160
+sk | Mezzo.sk | Mezzo.sk | programov: 40
+sk | Minimax.sk | Minimax.sk | programov: 159
 sk | MnamTV.sk | Mnam TV.sk | programov: 82
-sk | MnauTV.sk | Mnau TV.sk | programov: 100
+sk | MnauTV.sk | Mnau TV.sk | programov: 99
 sk | Moziklub.sk | Moziklub.sk | programov: 27
 sk | MusicBoxClassic.sk | Music Box Classic.sk | programov: 54
 sk | MusicBoxDance.sk | Music Box Dance.sk | programov: 54
 sk | MusicBoxHits.sk | Music Box Hits.sk | programov: 62
 sk | MusicBoxSexy.sk | Music Box Sexy.sk | programov: 54
 sk | MuzsikaTV.sk | Muzsika TV.sk | programov: 57
-sk | MyZenTV.sk | MyZen TV.sk | programov: 65
-sk | N24Doku.sk | N24 Doku.sk | programov: 66
-sk | NGC.sk | NGC.sk | programov: 65
-sk | NGCWild.sk | NGC Wild.sk | programov: 86
-sk | NHKWorldJapan.sk | NHK World Japan.sk | programov: 160
+sk | MyZenTV.sk | MyZen TV.sk | programov: 64
+sk | N24Doku.sk | N24 Doku.sk | programov: 65
+sk | NGC.sk | NGC.sk | programov: 64
+sk | NGCWild.sk | NGC Wild.sk | programov: 84
+sk | NHKWorldJapan.sk | NHK World Japan.sk | programov: 157
 sk | NOE.sk | NOE.sk | programov: 90
-sk | NatGeo.sk | Nat Geo.sk | programov: 65
-sk | NatGeoWild.sk | Nat Geo Wild.sk | programov: 86
-sk | NationalGeographic.sk | National Geographic.sk | programov: 65
-sk | NationalGeographicChannel.sk | National Geographic Channel.sk | programov: 65
-sk | NationalGeographicWild.sk | National Geographic Wild.sk | programov: 86
-sk | Nautical.sk | Nautical.sk | programov: 92
+sk | NatGeo.sk | Nat Geo.sk | programov: 64
+sk | NatGeoWild.sk | Nat Geo Wild.sk | programov: 84
+sk | NationalGeographic.sk | National Geographic.sk | programov: 64
+sk | NationalGeographicChannel.sk | National Geographic Channel.sk | programov: 64
+sk | NationalGeographicWild.sk | National Geographic Wild.sk | programov: 84
+sk | Nautical.sk | Nautical.sk | programov: 91
 sk | Newsmax.sk | Newsmax.sk | programov: 45
-sk | NickJr.sk | Nick Jr.sk | programov: 172
-sk | Nickelodeon.sk | Nickelodeon.sk | programov: 155
-sk | Nicktoons.sk | Nicktoons.sk | programov: 166
-sk | Nitro.sk | Nitro.sk | programov: 69
+sk | NickJr.sk | Nick Jr.sk | programov: 170
+sk | Nickelodeon.sk | Nickelodeon.sk | programov: 153
+sk | Nicktoons.sk | Nicktoons.sk | programov: 164
+sk | Nitro.sk | Nitro.sk | programov: 68
 sk | NoeTV.sk | Noe TV.sk | programov: 88
 sk | NovaInternational.sk | Nova International.sk | programov: 77
 sk | NovaIntl.sk | Nova Intl.sk | programov: 77
-sk | NovaSport1.sk | Nova Sport 1.sk | programov: 54
+sk | NovaSport1.sk | Nova Sport 1.sk | programov: 53
 sk | NovaSport2.sk | Nova Sport 2.sk | programov: 29
 sk | NovaSport3.sk | Nova Sport 3.sk | programov: 32
 sk | NovaSport4.sk | Nova Sport 4.sk | programov: 30
 sk | NovaSport5.sk | Nova Sport 5.sk | programov: 31
 sk | NovaSport6.sk | Nova Sport 6.sk | programov: 31
-sk | ORF1.sk | ORF 1.sk | programov: 110
-sk | ORF2.sk | ORF 2.sk | programov: 131
-sk | ORFIII.sk | ORF III.sk | programov: 63
+sk | ORF1.sk | ORF 1.sk | programov: 108
+sk | ORF2.sk | ORF 2.sk | programov: 129
+sk | ORFIII.sk | ORF III.sk | programov: 62
 sk | Ocko.sk | Óčko.sk | programov: 49
 sk | OckoBlack.sk | Óčko Black.sk | programov: 23
 sk | OckoExpres.sk | Óčko Expres.sk | programov: 23
@@ -990,137 +990,137 @@ sk | OckoStar.sk | Óčko Star.sk | programov: 25
 sk | PREMIERSPORT1.sk | PREMIER SPORT 1.sk | programov: 24
 sk | PREMIERSPORT2.sk | PREMIER SPORT 2.sk | programov: 25
 sk | PREMIERSPORT3.sk | PREMIER SPORT 3.sk | programov: 38
-sk | PRO7.sk | PRO7.sk | programov: 82
+sk | PRO7.sk | PRO7.sk | programov: 81
 sk | ParkTV.sk | Park TV.sk | programov: 54
 sk | PenthouseGold.sk | Penthouse Gold.sk | programov: 45
 sk | PenthouseRealityTV.sk | Penthouse Reality TV.sk | programov: 28
-sk | PlayboyTV.sk | Playboy TV.sk | programov: 153
+sk | PlayboyTV.sk | Playboy TV.sk | programov: 149
 sk | Plus.sk | Plus.sk | programov: 46
-sk | PolarTV.sk | Polar TV.sk | programov: 414
-sk | Premium.sk | Premium.sk | programov: 72
-sk | PrimaCoolSK.sk | Prima COOL SK.sk | programov: 67
-sk | PrimaKRIMI.sk | Prima KRIMI.sk | programov: 52
-sk | PrimaKRIMISK.sk | Prima KRIMI SK.sk | programov: 52
-sk | PrimaLoveSK.sk | Prima LOVE SK.sk | programov: 54
+sk | PolarTV.sk | Polar TV.sk | programov: 409
+sk | Premium.sk | Premium.sk | programov: 71
+sk | PrimaCoolSK.sk | Prima COOL SK.sk | programov: 66
+sk | PrimaKRIMI.sk | Prima KRIMI.sk | programov: 51
+sk | PrimaKRIMISK.sk | Prima KRIMI SK.sk | programov: 51
+sk | PrimaLoveSK.sk | Prima LOVE SK.sk | programov: 53
 sk | PrimaMax.sk | Prima Max.sk | programov: 33
-sk | PrimaSK.sk | Prima SK.sk | programov: 56
+sk | PrimaSK.sk | Prima SK.sk | programov: 55
 sk | PrivateTV.sk | Private TV.sk | programov: 24
-sk | ProSieben.sk | ProSieben.sk | programov: 82
+sk | ProSieben.sk | ProSieben.sk | programov: 81
 sk | RETROMusicTV.sk | RETRO Music TV.sk | programov: 36
 sk | RTL.sk | RTL.sk | programov: 55
 sk | RTLDE.sk | RTL DE.sk | programov: 56
-sk | RTLGold.sk | RTL Gold.sk | programov: 60
+sk | RTLGold.sk | RTL Gold.sk | programov: 59
 sk | RTLHAROM.sk | RTL HÁROM.sk | programov: 24
 sk | RTLHU.sk | RTL HU.sk | programov: 55
-sk | RTLKETTO.sk | RTL KETTŐ.sk | programov: 110
-sk | RTLOTTHON.sk | RTL OTTHON.sk | programov: 51
+sk | RTLKETTO.sk | RTL KETTŐ.sk | programov: 109
+sk | RTLOTTHON.sk | RTL OTTHON.sk | programov: 50
 sk | RTLZwei.sk | RTL Zwei.sk | programov: 49
 sk | RTVKrea.sk | RTV Krea.sk | programov: 18
-sk | RTVS24.sk | RTVS 24.sk | programov: 100
-sk | RTVSSport.sk | RTVS Šport.sk | programov: 61
+sk | RTVS24.sk | RTVS 24.sk | programov: 99
+sk | RTVSSport.sk | RTVS Šport.sk | programov: 60
 sk | RVTV.sk | RVTV.sk | programov: 44
-sk | Rai1.sk | Rai 1.sk | programov: 74
+sk | Rai1.sk | Rai 1.sk | programov: 72
 sk | RaiItalia.sk | Rai Italia.sk | programov: 14
-sk | RaiNews24.sk | Rai News 24.sk | programov: 161
-sk | RaiStoria.sk | Rai Storia.sk | programov: 91
+sk | RaiNews24.sk | Rai News 24.sk | programov: 158
+sk | RaiStoria.sk | Rai Storia.sk | programov: 90
 sk | RaiTre.sk | Rai Tre.sk | programov: 80
-sk | RaiUno.sk | Rai Uno.sk | programov: 78
-sk | RealityKings.sk | Reality Kings TV.sk | programov: 144
+sk | RaiUno.sk | Rai Uno.sk | programov: 76
+sk | RealityKings.sk | Reality Kings TV.sk | programov: 142
 sk | Rebel.sk | Rebel.sk | programov: 30
 sk | Redlight.sk | Redlight.sk | programov: 32
 sk | Relax.sk | Relax.sk | programov: 49
 sk | RetroMusicTelevision.sk | Retro Music Television.sk | programov: 34
-sk | RiKTV.sk | RiK TV.sk | programov: 203
+sk | RiKTV.sk | RiK TV.sk | programov: 200
 sk | RoznavskaTV.sk | Roznavska TV.sk | programov: 18
-sk | SIXX.sk | SIXX.sk | programov: 56
-sk | SPORTHDLIVE.sk | ŠPORT HD - LIVE.sk | programov: 61
+sk | SIXX.sk | SIXX.sk | programov: 55
+sk | SPORTHDLIVE.sk | ŠPORT HD - LIVE.sk | programov: 60
 sk | STINGRAYiConcerts.sk | STINGRAY iConcerts.sk | programov: 41
 sk | STRIKETV.sk | STRIKE TV.sk | programov: 58
-sk | STVR24.sk | STVR 24.sk | programov: 100
-sk | STVRSport.sk | STVR Sport.sk | programov: 61
+sk | STVR24.sk | STVR 24.sk | programov: 99
+sk | STVRSport.sk | STVR Sport.sk | programov: 60
 sk | Sat1.sk | Sat 1.sk | programov: 57
 sk | Senzi.sk | Senzi.sk | programov: 32
-sk | SeznamCzTV.sk | Seznam.cz TV.sk | programov: 48
-sk | SkveleTV.sk | Skvelé TV.sk | programov: 64
+sk | SeznamCzTV.sk | Seznam.cz TV.sk | programov: 47
+sk | SkveleTV.sk | Skvelé TV.sk | programov: 62
 sk | SkyNews.sk | Sky News.sk | programov: 88
 sk | SlagerMuzika.sk | Šláger Muzika.sk | programov: 36
 sk | SlagerOriginal.sk | Šláger Originál.sk | programov: 30
 sk | SlagerTVHU.sk | Sláger TV HU.sk | programov: 52
 sk | SorozatPlus.sk | Sorozat+.sk | programov: 54
 sk | Sorozatklub.sk | Sorozatklub.sk | programov: 48
-sk | SparkTV.sk | Spark TV.sk | programov: 66
+sk | SparkTV.sk | Spark TV.sk | programov: 65
 sk | Spektrum.sk | Spektrum.sk | programov: 70
 sk | SpektrumHome.sk | Spektrum Home.sk | programov: 74
 sk | Sport1.sk | Sport 1.sk | programov: 34
 sk | Sport2.sk | Sport 2.sk | programov: 30
 sk | Story4CZ.sk | Story4 CZ.sk | programov: 43
-sk | SuperRTL.sk | Super RTL.sk | programov: 33
-sk | SuperTV2.sk | Super TV2.sk | programov: 54
-sk | TA3.sk | TA3.sk | programov: 105
+sk | SuperRTL.sk | Super RTL.sk | programov: 30
+sk | SuperTV2.sk | Super TV2.sk | programov: 53
+sk | TA3.sk | TA3.sk | programov: 104
 sk | TLC.sk | TLC.sk | programov: 47
 sk | TOPTVTopolniky.sk | TOP TV Topolniky.sk | programov: 18
-sk | TRTWorld.sk | TRT World.sk | programov: 100
-sk | TV1000RusskoeKino.sk | TV 1000 Russkoe Kino.sk | programov: 35
-sk | TV2.sk | TV2.sk | programov: 55
-sk | TV2Klub.sk | TV2Klub.sk | programov: 83
-sk | TV2Sef.sk | TV2 Séf.sk | programov: 71
-sk | TV4.sk | TV4.sk | programov: 49
-sk | TV7.sk | TV7.sk | programov: 321
+sk | TRTWorld.sk | TRT World.sk | programov: 99
+sk | TV1000RusskoeKino.sk | TV 1000 Russkoe Kino.sk | programov: 34
+sk | TV2.sk | TV2.sk | programov: 54
+sk | TV2Klub.sk | TV2Klub.sk | programov: 81
+sk | TV2Sef.sk | TV2 Séf.sk | programov: 70
+sk | TV4.sk | TV4.sk | programov: 48
+sk | TV7.sk | TV7.sk | programov: 317
 sk | TV7Presov.sk | TV7 Presov.sk | programov: 18
 sk | TV8.sk | TV8.sk | programov: 56
 sk | TV9.sk | TV9.sk | programov: 27
 sk | TVBanovce.sk | TV Bánovce.sk | programov: 54
 sk | TVBratislava.sk | TV Bratislava.sk | programov: 54
-sk | TVBrezova.sk | TV Brezová.sk | programov: 143
+sk | TVBrezova.sk | TV Brezová.sk | programov: 142
 sk | TVDoktor.sk | TV Doktor.sk | programov: 88
 sk | TVDolnyKubin.sk | TV Dolný Kubín.sk | programov: 14
 sk | TVEInternacional.sk | TVE Internacional.sk | programov: 18
-sk | TVHronka.sk | TV Hronka.sk | programov: 201
-sk | TVJOJ.sk | TV JOJ.sk | programov: 57
+sk | TVHronka.sk | TV Hronka.sk | programov: 199
+sk | TVJOJ.sk | TV JOJ.sk | programov: 56
 sk | TVKezmarok.sk | TV Kežmarok.sk | programov: 14
 sk | TVKomarno.sk | TV Komárno.sk | programov: 16
-sk | TVKrea.sk | TV Krea.sk | programov: 166
+sk | TVKrea.sk | TV Krea.sk | programov: 165
 sk | TVLUX.sk | TV LUX.sk | programov: 99
-sk | TVMistral.sk | TV Mistrál.sk | programov: 91
+sk | TVMistral.sk | TV Mistrál.sk | programov: 90
 sk | TVMoldava.sk | TV Moldava.sk | programov: 18
-sk | TVMyjava.sk | TV Myjava.sk | programov: 143
-sk | TVNitricka.sk | TV Nitrička.sk | programov: 214
+sk | TVMyjava.sk | TV Myjava.sk | programov: 142
+sk | TVNitricka.sk | TV Nitrička.sk | programov: 212
 sk | TVNoveZamky.sk | TV Nove Zamky.sk | programov: 18
 sk | TVOSEM.sk | TV OSEM.sk | programov: 32
-sk | TVPInfo.sk | TVP Info.sk | programov: 186
-sk | TVPPolonia.sk | TVP Polonia.sk | programov: 85
-sk | TVPWorld.sk | TVP World.sk | programov: 244
+sk | TVPInfo.sk | TVP Info.sk | programov: 179
+sk | TVPPolonia.sk | TVP Polonia.sk | programov: 83
+sk | TVPWorld.sk | TVP World.sk | programov: 242
 sk | TVPaprika.sk | TV Paprika.sk | programov: 64
-sk | TVPaprikaHU.sk | TV Paprika HU.sk | programov: 70
-sk | TVPoprad.sk | TV Poprad.sk | programov: 592
-sk | TVPovazie.sk | TV Považie.sk | programov: 216
+sk | TVPaprikaHU.sk | TV Paprika HU.sk | programov: 69
+sk | TVPoprad.sk | TV Poprad.sk | programov: 585
+sk | TVPovazie.sk | TV Považie.sk | programov: 214
 sk | TVREBEL.sk | TV REBEL.sk | programov: 24
 sk | TVRaj.sk | TV Raj.sk | programov: 14
-sk | TVReduta.sk | TV Reduta.sk | programov: 108
-sk | TVRiK.sk | TV RiK.sk | programov: 196
+sk | TVReduta.sk | TV Reduta.sk | programov: 107
+sk | TVRiK.sk | TV RiK.sk | programov: 193
 sk | TVRomana.sk | TV Romana.sk | programov: 18
-sk | TVRuzinov.sk | TV Ružinov.sk | programov: 84
-sk | TVRuzomberok.sk | TV Ružomberok.sk | programov: 131
-sk | TVSEN.sk | TV SEN.sk | programov: 143
-sk | TVSpark.sk | TV Spark.sk | programov: 66
-sk | TVStaraTura.sk | TV Stará Turá.sk | programov: 143
-sk | TVTuriec.sk | TV Turiec.sk | programov: 161
+sk | TVRuzinov.sk | TV Ružinov.sk | programov: 83
+sk | TVRuzomberok.sk | TV Ružomberok.sk | programov: 130
+sk | TVSEN.sk | TV SEN.sk | programov: 142
+sk | TVSpark.sk | TV Spark.sk | programov: 65
+sk | TVStaraTura.sk | TV Stará Turá.sk | programov: 142
+sk | TVTuriec.sk | TV Turiec.sk | programov: 159
 sk | TVVEGA.sk | TV VEGA.sk | programov: 14
-sk | TVZemplin.sk | TV Zemplín.sk | programov: 124
+sk | TVZemplin.sk | TV Zemplín.sk | programov: 121
 sk | TravelChannel.sk | Travel Channel.sk | programov: 54
-sk | TravelXP.sk | Travel XP.sk | programov: 107
-sk | TrueAmateurs.sk | True Amateurs.sk | programov: 147
-sk | TurboTV.sk | Turbo TV.sk | programov: 113
-sk | UATVEn.sk | UATV English.sk | programov: 104
+sk | TravelXP.sk | Travel XP.sk | programov: 106
+sk | TrueAmateurs.sk | True Amateurs.sk | programov: 145
+sk | TurboTV.sk | Turbo TV.sk | programov: 111
+sk | UATVEn.sk | UATV English.sk | programov: 101
 sk | UATVRu.sk | UA TV Cyrillic.sk | programov: 0
 sk | VIOBS.sk | VIO BS.sk | programov: 14
 sk | VIXEN.sk | VIXEN.sk | programov: 41
-sk | VOX.sk | VOX.sk | programov: 61
+sk | VOX.sk | VOX.sk | programov: 60
 sk | ViasatEpicDrama.sk | Viasat Epic Drama.sk | programov: 45
-sk | ViasatExplore.sk | Viasat Explore.sk | programov: 58
+sk | ViasatExplore.sk | Viasat Explore.sk | programov: 57
 sk | ViasatHistory.sk | Viasat History.sk | programov: 50
-sk | ViasatNature.sk | Viasat Nature.sk | programov: 49
-sk | ViasatTrueCrime.sk | Viasat True Crime.sk | programov: 57
-sk | Wau.sk | Wau.sk | programov: 57
-sk | Welt.sk | Welt.sk | programov: 176
+sk | ViasatNature.sk | Viasat Nature.sk | programov: 48
+sk | ViasatTrueCrime.sk | Viasat True Crime.sk | programov: 56
+sk | Wau.sk | Wau.sk | programov: 56
+sk | Welt.sk | Welt.sk | programov: 174
 sk | ZapadoslovenskaTV.sk | Zapadoslovenska TV.sk | programov: 18
