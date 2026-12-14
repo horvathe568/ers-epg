@@ -19,19 +19,22 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Stiahnuť programy z Open-EPG (tvoj guide)
+      - name: Stiahnuť programy z Open-EPG
         run: |
-          curl -fsSL --retry 4 --retry-delay 20 -A "Mozilla/5.0" -o guide.xml.gz https://www.open-epg.com/generate/hw9SZJYmDW.xml.gz
-          ls -la guide.xml.gz
-          gzip -t guide.xml.gz
+          curl -fsSL --retry 4 --retry-delay 20 -A "Mozilla/5.0" -o guide.xml.gz https://www.open-epg.com/generate/hw9SZJYmDW.xml.gz || true
+          curl -fsSL --retry 4 --retry-delay 20 -A "Mozilla/5.0" -o slovakia.xml.gz https://www.open-epg.com/files/slovakia.xml.gz || true
+          curl -fsSL --retry 4 --retry-delay 20 -A "Mozilla/5.0" -o czech.xml.gz https://www.open-epg.com/files/czech.xml.gz || true
+          ls -la *.xml.gz
 
       - name: Vyrobiť epg.xml.gz
         run: python build_epg.py
 
       - name: Uložiť zmenu
+        if: always()
         run: |
           git config user.name "epg-bot"
           git config user.email "epg-bot@users.noreply.github.com"
-          git add epg.xml.gz kanaly_open_epg.txt
+          git add kanaly_open_epg.txt
+          git add epg.xml.gz || true
           git diff --cached --quiet || git commit -m "EPG $(date -u +%F_%H%M)"
           git push
