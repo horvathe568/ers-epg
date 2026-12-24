@@ -1,7 +1,7 @@
 {
   "poznamka": "Rozvrh ERS Teen TV. Čas konca = od tej chvíle sa nedá pozerať. Rano sa povolí od 'rano'. Zmena: uprav čas v riadku a ulož (Commit) v GitHube.",
   "timezone": "Europe/London",
-  "rano": "05:00",
+  "rano": "03:00",
   "tyzden": {
     "pondelok": "22:00",
     "utorok": "22:00",
