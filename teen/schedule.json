@@ -1,0 +1,36 @@
+{
+  "poznamka": "Rozvrh ERS Teen TV. Čas konca = od tej chvíle sa nedá pozerať. Rano sa povolí od 'rano'. Zmena: uprav čas v riadku a ulož (Commit) v GitHube.",
+  "timezone": "Europe/London",
+  "rano": "05:00",
+  "tyzden": {
+    "pondelok": "22:00",
+    "utorok": "22:00",
+    "streda": "22:00",
+    "stvrtok": "22:00",
+    "piatok": "23:00",
+    "sobota": "23:00",
+    "nedela": "22:00"
+  },
+  "vynimky": {
+    "2026-12-24": "24:00",
+    "2026-12-25": "23:00",
+    "2026-12-26": "23:00",
+    "2026-12-28": "23:00",
+    "2026-12-31": "24:00",
+    "2027-01-01": "23:00",
+    "2027-03-26": "23:00",
+    "2027-03-29": "23:00",
+    "2027-05-03": "23:00",
+    "2027-05-31": "23:00",
+    "2027-08-30": "23:00",
+    "2027-12-24": "24:00",
+    "2027-12-25": "23:00",
+    "2027-12-27": "23:00",
+    "2027-12-28": "23:00",
+    "2027-12-31": "24:00"
+  },
+  "prazdniny": {
+    "poznamka": "Zatiaľ platí bežný režim. Ak chceš, pridaj sem rozsahy dátumov s iným časom.",
+    "rozsahy": []
+  }
+}
