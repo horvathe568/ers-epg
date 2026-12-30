@@ -37,7 +37,7 @@
  },
  {
   "name": "JOJ Plus",
-  "url": "https://santovic-test.6f.sk/sktv-forwarders/get.php?x=JOJP",
+  "url": "http://212.102.38.45/live/test_pluska_25p/playlist.m3u8",
   "tags": [
    "sk"
   ],
